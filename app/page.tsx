@@ -1,65 +1,151 @@
-import Image from "next/image";
+import Navbar from "@/components/Navbar";
+import Button from "@/components/Button";
+import Container from "@/components/Container";
+import SectionTitle from "@/components/SectionTitle";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <main className="min-h-screen bg-primary text-white">
+      
+      {/* NAVBAR */}
+      <Navbar />
+
+      {/* HERO TEST SECTION */}
+      <section className="section-spacing pt-40">
+        <Container>
+
+          <div className="glass-card p-12">
+
+            <p className="mb-4 text-sm uppercase tracking-[0.2em] text-cyan-400">
+              PREMIUM TRAINING PLATFORM
+            </p>
+
+            <h1 className="gradient-text max-w-4xl text-6xl font-bold leading-tight">
+              Build Skills for the Future of AI & Technology.
+            </h1>
+
+            <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
+              Altaya Solutions helps students, freshers, and professionals
+              master future-ready AI & IT skills through premium learning,
+              mentorship, internships, and real-world projects.
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Button>
+                Explore Programs
+              </Button>
+
+              <Button variant="secondary">
+                Talk to Advisor
+              </Button>
+            </div>
+
+          </div>
+
+        </Container>
+      </section>
+
+      {/* SECTION TITLE TEST */}
+      <section className="section-spacing">
+        <Container>
+
+          <SectionTitle
+            title="Why Altaya?"
+            subtitle="A premium learning ecosystem designed for transformation, career growth, and industry readiness."
+          />
+
+          <div className="grid gap-8 md:grid-cols-3">
+
+            <div className="glass-card p-8">
+              <h3 className="text-2xl font-semibold">
+                Industry-Focused Learning
+              </h3>
+
+              <p className="mt-4 leading-7 text-slate-400">
+                Structured AI & IT programs built with practical industry
+                relevance and real-world applications.
+              </p>
+            </div>
+
+            <div className="glass-card p-8">
+              <h3 className="text-2xl font-semibold">
+                Internship Opportunities
+              </h3>
+
+              <p className="mt-4 leading-7 text-slate-400">
+                Hands-on experience and career exposure through integrated
+                internship pathways.
+              </p>
+            </div>
+
+            <div className="glass-card p-8">
+              <h3 className="text-2xl font-semibold">
+                Community & Mentorship
+              </h3>
+
+              <p className="mt-4 leading-7 text-slate-400">
+                Continuous growth through alumni interaction, mentorship,
+                collaboration, and peer learning.
+              </p>
+            </div>
+
+          </div>
+
+        </Container>
+      </section>
+
+      {/* BUTTON TEST SECTION */}
+      <section className="section-spacing">
+        <Container>
+
+          <SectionTitle
+            title="Reusable Button System"
+            subtitle="Testing primary and secondary actions across the design system."
+          />
+
+          <div className="flex flex-wrap gap-6">
+
+            <Button>
+              Primary Button
+            </Button>
+
+            <Button variant="secondary">
+              Secondary Button
+            </Button>
+
+          </div>
+
+        </Container>
+      </section>
+
+      {/* SPACING TEST */}
+      <section className="section-spacing">
+        <Container>
+
+          <div className="glass-card px-16 py-20">
+
+            <div className="flex flex-col items-center">
+
+              <p className="text-sm uppercase tracking-[0.3em] text-cyan-400">
+                DESIGN SYSTEM TEST
+              </p>
+
+              <h2 className="mt-8 max-w-5xl text-center text-5xl font-bold leading-[1.1] tracking-tight">
+                Consistent Spacing & Layout Rhythm
+              </h2>
+
+              <p className="mt-8 max-w-4xl text-center text-lg leading-8 text-slate-400">
+                This section helps verify typography hierarchy, spacing rhythm,
+                container sizing, and visual balance across the system.
+              </p>
+
+            </div>
+
+          </div>
+
+        </Container>
+      </section>
+
+    </main>
   );
 }
