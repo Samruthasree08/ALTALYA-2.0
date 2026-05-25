@@ -1,25 +1,29 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import SmoothScroll from "@/components/animations/smooth-scroll";
+import Navbar from "@/components/layout/Navbar";
 
-const inter = Inter({
+const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
-  variable: "--font-body",
+  variable: "--font-space",
 });
 
 export const metadata: Metadata = {
-  title: "Altaya Solutions",
-  description: "Premium AI & IT Training Platform",
+  title: "Altalya",
+  description: "AI-focused tech training platform",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} bg-primary text-white antialiased`}>
+    <html lang="en">
+      <body className={spaceGrotesk.variable}>
+        <SmoothScroll />
+        <Navbar />
         {children}
       </body>
     </html>

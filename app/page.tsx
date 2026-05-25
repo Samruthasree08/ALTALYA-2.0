@@ -1,151 +1,121 @@
-import Navbar from "@/components/Navbar";
-import Button from "@/components/Button";
-import Container from "@/components/Container";
-import SectionTitle from "@/components/SectionTitle";
+import Container from "@/components/layout/Container";
+import Section from "@/components/layout/Section";
+
+import Button from "@/components/ui/Button";
+import SectionTitle from "@/components/ui/section-title";
+
+import Reveal from "@/components/animations/reveal";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-primary text-white">
-      
-      {/* NAVBAR */}
-      <Navbar />
-
-      {/* HERO TEST SECTION */}
-      <section className="section-spacing pt-40">
+    <main>
+      <Section>
         <Container>
+          <div className="content-spacing">
+            <Reveal>
+              <SectionTitle
+                eyebrow="Altalya Design System"
+                title="Global UI Foundation"
+                description="Testing the cinematic design system before building the actual website."
+              />
+            </Reveal>
 
-          <div className="glass-card p-12">
+            <Reveal>
+              <div className="flex flex-wrap gap-4">
+                <Button>
+                  Primary Button
+                </Button>
 
-            <p className="mb-4 text-sm uppercase tracking-[0.2em] text-cyan-400">
-              PREMIUM TRAINING PLATFORM
-            </p>
+                <Button variant="secondary">
+                  Secondary Button
+                </Button>
+              </div>
+            </Reveal>
 
-            <h1 className="gradient-text max-w-4xl text-6xl font-bold leading-tight">
-              Build Skills for the Future of AI & Technology.
-            </h1>
+            <Reveal>
+              <div className="card-grid">
+                <div className="glow-card">
+                  <div className="eyebrow">
+                    AI / ML
+                  </div>
 
-            <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
-              Altaya Solutions helps students, freshers, and professionals
-              master future-ready AI & IT skills through premium learning,
-              mentorship, internships, and real-world projects.
-            </p>
+                  <h3 className="card-heading">
+                    Future-focused training
+                  </h3>
 
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Button>
-                Explore Programs
-              </Button>
+                  <p className="body-text">
+                    Live mentor-led sessions with real-world
+                    project learning and placement-focused
+                    mentorship.
+                  </p>
+                </div>
 
-              <Button variant="secondary">
-                Talk to Advisor
-              </Button>
-            </div>
+                <div className="glow-card">
+                  <div className="eyebrow">
+                    Full Stack
+                  </div>
 
+                  <h3 className="card-heading">
+                    Build production apps
+                  </h3>
+
+                  <p className="body-text">
+                    Learn React, Node.js, APIs,
+                    deployment, collaboration, and
+                    scalable architectures.
+                  </p>
+                </div>
+
+                <div className="glow-card">
+                  <div className="eyebrow">
+                    Cloud & DevOps
+                  </div>
+
+                  <h3 className="card-heading">
+                    Deploy modern systems
+                  </h3>
+
+                  <p className="body-text">
+                    Master Docker, CI/CD, AWS,
+                    monitoring, and infrastructure
+                    automation.
+                  </p>
+                </div>
+              </div>
+            </Reveal>
           </div>
-
         </Container>
-      </section>
+      </Section>
 
-      {/* SECTION TITLE TEST */}
-      <section className="section-spacing">
+      <Section>
         <Container>
+          <Reveal>
+            <div className="glow-card content-spacing">
+              <div className="eyebrow">
+                Motion Test
+              </div>
 
-          <SectionTitle
-            title="Why Altaya?"
-            subtitle="A premium learning ecosystem designed for transformation, career growth, and industry readiness."
-          />
-
-          <div className="grid gap-8 md:grid-cols-3">
-
-            <div className="glass-card p-8">
-              <h3 className="text-2xl font-semibold">
-                Industry-Focused Learning
-              </h3>
-
-              <p className="mt-4 leading-7 text-slate-400">
-                Structured AI & IT programs built with practical industry
-                relevance and real-world applications.
-              </p>
-            </div>
-
-            <div className="glass-card p-8">
-              <h3 className="text-2xl font-semibold">
-                Internship Opportunities
-              </h3>
-
-              <p className="mt-4 leading-7 text-slate-400">
-                Hands-on experience and career exposure through integrated
-                internship pathways.
-              </p>
-            </div>
-
-            <div className="glass-card p-8">
-              <h3 className="text-2xl font-semibold">
-                Community & Mentorship
-              </h3>
-
-              <p className="mt-4 leading-7 text-slate-400">
-                Continuous growth through alumni interaction, mentorship,
-                collaboration, and peer learning.
-              </p>
-            </div>
-
-          </div>
-
-        </Container>
-      </section>
-
-      {/* BUTTON TEST SECTION */}
-      <section className="section-spacing">
-        <Container>
-
-          <SectionTitle
-            title="Reusable Button System"
-            subtitle="Testing primary and secondary actions across the design system."
-          />
-
-          <div className="flex flex-wrap gap-6">
-
-            <Button>
-              Primary Button
-            </Button>
-
-            <Button variant="secondary">
-              Secondary Button
-            </Button>
-
-          </div>
-
-        </Container>
-      </section>
-
-      {/* SPACING TEST */}
-      <section className="section-spacing">
-        <Container>
-
-          <div className="glass-card px-16 py-20">
-
-            <div className="flex flex-col items-center">
-
-              <p className="text-sm uppercase tracking-[0.3em] text-cyan-400">
-                DESIGN SYSTEM TEST
-              </p>
-
-              <h2 className="mt-8 max-w-5xl text-center text-5xl font-bold leading-[1.1] tracking-tight">
-                Consistent Spacing & Layout Rhythm
+              <h2 className="section-heading max-w-[900px]">
+                The website should feel immersive,
+                cinematic, and futuristic.
               </h2>
 
-              <p className="mt-8 max-w-4xl text-center text-lg leading-8 text-slate-400">
-                This section helps verify typography hierarchy, spacing rhythm,
-                container sizing, and visual balance across the system.
+              <p className="body-large max-w-[700px]">
+                Smooth scrolling, reveal animations,
+                spacing rhythm, and premium visual
+                systems together create the feeling
+                of a next-generation AI platform.
               </p>
 
+              <div>
+                <Button>
+                  Experience Altalya →
+                </Button>
+              </div>
             </div>
-
-          </div>
-
+          </Reveal>
         </Container>
-      </section>
-
+      </Section>
     </main>
   );
 }
