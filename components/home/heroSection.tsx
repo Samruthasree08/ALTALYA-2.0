@@ -10,10 +10,6 @@ export default function HeroSection() {
           <Reveal>
             <div className="hero-content">
 
-              <p className="eyebrow">
-                AI · IT Training · DPIIT Recognised
-              </p>
-
               <h1 className="hero-heading">
                 AI is replacing jobs.
                 <br />
@@ -22,7 +18,8 @@ export default function HeroSection() {
 
               <p className="hero-subtext">
                 Live training by industry experts.
-                Online via Zoom · Offline in Tiruppur.
+                <br />
+                Online · Offline 
               </p>
 
             </div>

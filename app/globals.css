@@ -96,21 +96,27 @@ p {
 }
 
 .display-heading {
-  font-size: clamp(4rem, 8vw, 7rem);
-  line-height: 0.95;
+  font-size: clamp(3.2rem, 6vw, 5.8rem);
+
+  line-height: 0.98;
+
   letter-spacing: -0.05em;
+
   font-weight: 700;
 }
 
 .section-heading {
-  font-size: clamp(2.75rem, 6vw, 5rem);
-  line-height: 1;
+  font-size: clamp(2.2rem, 4.5vw, 4rem);
+
+  line-height: 1.05;
+
   letter-spacing: -0.04em;
+
   font-weight: 700;
 }
 
 .card-heading {
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-size: clamp(1.2rem, 2vw, 1.8rem);
   line-height: 1.15;
   font-weight: 600;
 }
@@ -122,7 +128,7 @@ p {
 }
 
 .body-text {
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1.8;
   color: var(--color-ghost);
 }
@@ -132,6 +138,60 @@ p {
   letter-spacing: 0.25em;
   text-transform: uppercase;
   color: var(--color-white);
+}
+
+/* =========================
+   HERO / STAT TYPOGRAPHY
+========================= */
+
+.massive-stat {
+  font-size: clamp(3.5rem, 10vw, 7rem);
+
+  line-height: 0.9;
+
+  font-weight: 800;
+
+  letter-spacing: -0.08em;
+
+  color: var(--color-white);
+}
+
+.stat-card-number {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+
+  line-height: 1;
+
+  font-weight: 700;
+
+  letter-spacing: -0.05em;
+
+  color: var(--color-white);
+}
+
+.stat-card-label {
+  font-size: 0.95rem;
+
+  line-height: 1.7;
+
+  color: var(--color-ghost);
+}
+
+/* =========================
+   STAT GRID
+========================= */
+
+.stats-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 28px;
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* =========================
@@ -172,13 +232,13 @@ p {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 20px;
+  gap: 14px;
 
-  min-height: 260px;
+  min-height: 200px;
 
-  padding: 36px;
+  padding: 24px;
 
-  border-radius: 32px;
+  border-radius: 24px;
 
   border: 1px solid rgba(0, 0, 0, 0.06);
 
@@ -234,7 +294,14 @@ p {
 ========================= */
 
 .primary-button {
-  height: 56px;
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 56px;
 
   padding-inline: 28px;
 
@@ -246,9 +313,12 @@ p {
 
   font-weight: 600;
 
+  line-height: 1;
+
+  white-space: nowrap;
+
   transition: all 0.3s ease;
 }
-
 .primary-button:hover {
   transform: translateY(-2px);
 
@@ -257,7 +327,14 @@ p {
 }
 
 .secondary-button {
-  height: 56px;
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  min-height: 56px;
 
   padding-inline: 28px;
 
@@ -268,6 +345,12 @@ p {
   background: rgba(255,255,255,0.03);
 
   color: var(--color-white);
+
+  font-weight: 600;
+
+  line-height: 1;
+
+  white-space: nowrap;
 
   transition: all 0.3s ease;
 }
@@ -517,123 +600,5 @@ p {
 
   .navbar-logo-image {
     height: 34px;
-  }
-}
-
-/* =========================
-   HERO SECTION SYSTEM
-========================= */
-
-.hero-section {
-  position: relative;
-
-  padding-top: 180px;
-  padding-bottom: 140px;
-
-  overflow: hidden;
-}
-
-.hero-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  text-align: center;
-
-  gap: 36px;
-
-  max-width: 980px;
-
-  margin-inline: auto;
-}
-
-.hero-content {
-  display: flex;
-  flex-direction: column;
-
-  align-items: center;
-
-  gap: 28px;
-}
-
-.hero-heading {
-  max-width: 950px;
-
-  font-size: clamp(4rem, 9vw, 7.5rem);
-
-  line-height: 0.92;
-
-  letter-spacing: -0.06em;
-
-  font-weight: 700;
-
-  color: var(--color-white);
-}
-
-.hero-subtext {
-  max-width: 760px;
-
-  font-size: clamp(1rem, 1.4vw, 1.2rem);
-
-  line-height: 1.9;
-
-  color: var(--color-ghost);
-}
-
-.hero-actions {
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  flex-wrap: wrap;
-
-  gap: 16px;
-}
-
-.hero-trustline {
-  font-size: 0.82rem;
-
-  letter-spacing: 0.12em;
-
-  text-transform: uppercase;
-
-  color: var(--color-muted);
-
-  text-align: center;
-}
-
-/* =========================
-   RESPONSIVE HERO
-========================= */
-
-@media (max-width: 768px) {
-  .hero-section {
-    padding-top: 150px;
-    padding-bottom: 110px;
-  }
-
-  .hero-wrapper {
-    gap: 28px;
-  }
-
-  .hero-content {
-    gap: 22px;
-  }
-
-  .hero-heading {
-    font-size: clamp(3rem, 14vw, 5rem);
-
-    line-height: 0.98;
-  }
-
-  .hero-actions {
-    width: 100%;
-
-    flex-direction: column;
-  }
-
-  .hero-actions button {
-    width: 100%;
   }
 }
