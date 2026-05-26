@@ -23,11 +23,11 @@ export default function WhyLearnAI() {
                 65%
               </div>
 
-              <h2 className="section-heading max-w-[900px]">
+              <h2 className="section-heading why-ai-heading">
                 of today's jobs won't exist in 10 years.
               </h2>
 
-              <p className="body-large max-w-[850px]">
+              <p className="body-large why-ai-content">
                 But AI engineers, cloud architects, and full-stack developers?
                 The demand is exploding.
               </p>
@@ -88,7 +88,7 @@ export default function WhyLearnAI() {
 
           {/* Closing Line */}
           <Reveal>
-            <h2 className="section-heading max-w-[950px]">
+            <h2 className="section-heading why-ai-heading">
               The question isn't whether to learn tech.
               <br />
               It's whether you can afford not to.

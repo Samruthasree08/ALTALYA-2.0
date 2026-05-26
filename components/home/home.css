@@ -290,6 +290,14 @@
   font-weight: 600;
 }
 
+.why-ai-heading {
+  max-width: 850px;
+}
+
+.why-ai-content {
+  max-width: 900px;
+}
+
 /* =========================
    RESPONSIVE
 ========================= */
