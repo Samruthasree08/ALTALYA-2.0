@@ -1,62 +1,97 @@
+.testimonials-section {
+  position: relative;
+}
+
+/* =========================
+   HEADER (SYSTEM ALIGNED)
+========================= */
+
 .testimonials-header {
   max-width: 850px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 18px;
 }
 
 .testimonials-header p {
-  margin-top: 18px;
+  line-height: 1.9;
+  color: var(--color-ghost);
 }
 
-/* CARD */
+/* =========================
+   CARD SYSTEM (UNIFIED WITH HOME DESIGN TOKENS)
+========================= */
+
 .testimonial-card {
   width: 300px;
-
   flex: 0 0 auto;
 
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: 6px;
+
+  gap: 10px;
 
   padding: 40px;
+
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  border: 1px solid rgba(14, 165, 233, 0.08);
+
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+
+  backdrop-filter: blur(10px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .testimonial-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
+
+  border-color: rgba(14, 165, 233, 0.22);
+
+  box-shadow: 0 10px 30px rgba(14, 165, 233, 0.08);
 }
 
-/* TOP */
+/* =========================
+   CONTENT STRUCTURE
+========================= */
+
 .testimonial-top {
-  margin-bottom: 2px; 
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
 }
 
 .card-heading {
-  margin: 0; 
+  margin: 0;
 }
 
-/* ROLE */
 .testimonial-role {
-  margin-top: 1px;   
-  margin-bottom: 2px; 
+  margin: 0;
   font-size: 0.9rem;
   color: var(--color-muted);
 }
 
-/* MESSAGE */
 .testimonial-message {
-  margin-top: 2px;  
-  line-height: 1.5;
+  margin: 0;
+  line-height: 1.7;
   font-size: 0.95rem;
   color: var(--color-text);
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  .testimonial-card {
-    min-height: auto;
-  }
-}
+/* =========================
+   MARQUEE SYSTEM (UNCHANGED LOGIC, CLEANED SPACING)
+========================= */
 
-/* MARQUEE */
 .testimonial-marquee {
   overflow: hidden;
   position: relative;
@@ -65,12 +100,12 @@
 
 .testimonial-track {
   display: flex;
-  gap: 60px;
+  gap: 40px;
   width: max-content;
+
   animation: scroll 12s linear infinite;
 }
 
-/* Pause on hover */
 .testimonial-marquee:hover .testimonial-track {
   animation-play-state: paused;
 }
@@ -79,7 +114,23 @@
   0% {
     transform: translateX(0);
   }
+
   100% {
     transform: translateX(-50%);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-height: auto;
+    padding: 28px;
+  }
+
+  .testimonial-track {
+    gap: 24px;
   }
 }

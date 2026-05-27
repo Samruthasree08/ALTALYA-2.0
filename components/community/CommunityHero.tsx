@@ -24,8 +24,8 @@ export default function CommunityHero() {
                     }}
                 >
 
-                    <p className="eyebrow">
-                        COMMUNITY ECOSYSTEM
+                    <p className="eyebrow community-eyebrow-spacer">
+                        &nbsp;
                     </p>
 
                     <h1 className="display-heading community-main-heading">

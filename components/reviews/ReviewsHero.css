@@ -1,52 +1,109 @@
+.reviews-hero-section {
+  position: relative;
+
+  padding-top: 180px;
+  padding-bottom: 90px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   HERO WRAPPER (GLOBAL MATCH)
+========================= */
+
 .reviews-hero {
+  position: relative;
+
   display: flex;
   flex-direction: column;
   align-items: center;
+
   text-align: center;
 
-  max-width: 1000px;
-  margin: 0 auto;
+  gap: 36px;
+
+  max-width: 980px;
+  margin-inline: auto;
 }
 
+/* =========================
+   CONTENT BLOCK (GLOBAL RHYTHM)
+========================= */
+
+.reviews-hero-content {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 28px;
+}
+
+/* =========================
+   TYPOGRAPHY CONSTRAINTS
+========================= */
+
 .reviews-heading {
-  margin-top: 28px;
-  max-width: 900px;
+  max-width: 860px;
 }
 
 .reviews-subtext {
-  margin-top: 28px;
   max-width: 760px;
 }
 
+/* =========================
+   EYEBROW FIX (NO MARGIN HACKS)
+========================= */
 
-/* OPTIONAL PREMIUM FEEL */
-.reviews-hero {
-  position: relative;
+.reviews-hero .eyebrow {
+  margin: 0;
 }
+
+/* =========================
+   PREMIUM BACKGROUND GLOW
+========================= */
 
 .reviews-hero::before {
   content: "";
+
   position: absolute;
 
-  width: 500px;
-  height: 500px;
-
-  background: radial-gradient(
-    rgba(14,165,233,0.10),
-    transparent 70%
-  );
-
-  top: -120px;
+  top: -140px;
   left: 50%;
   transform: translateX(-50%);
 
-  filter: blur(60px);
+  width: 520px;
+  height: 520px;
+
+  background: radial-gradient(
+    rgba(14,165,233,0.12),
+    transparent 70%
+  );
+
+  filter: blur(40px);
 
   z-index: -1;
+
+  pointer-events: none;
 }
 
-/* RESPONSIVE */
+/* =========================
+   RESPONSIVE (GLOBAL CONSISTENCY)
+========================= */
+
 @media (max-width: 768px) {
+  .reviews-hero-section {
+    padding-top: 150px;
+    padding-bottom: 100px;
+  }
+
+  .reviews-hero {
+    gap: 28px;
+  }
+
+  .reviews-hero-content {
+    gap: 22px;
+  }
 
   .reviews-heading {
     max-width: 100%;
@@ -55,8 +112,4 @@
   .reviews-subtext {
     max-width: 100%;
   }
-
-}
-.reviews-hero .eyebrow {
-  margin-top: 55px; /* adjust 8px–20px based on feel */
 }

@@ -25,7 +25,7 @@ export default function ReviewsHero() {
           >
 
             <p className="eyebrow">
-              SUCCESS STORIES
+              &nbsp;
             </p>
 
             <h1 className="display-heading reviews-heading">

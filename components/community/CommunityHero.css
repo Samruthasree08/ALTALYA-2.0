@@ -1,48 +1,85 @@
+.community-hero-section {
+  position: relative;
+
+  padding-top: 180px;
+  padding-bottom: 90px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   HERO WRAPPER (MATCHES hero-wrapper)
+========================= */
+
 .community-hero-center {
+  position: relative;
+
   display: flex;
   flex-direction: column;
   align-items: center;
+
   text-align: center;
 
-  max-width: 1000px;
-  margin: 0 auto;
+  gap: 36px;
+
+  max-width: 980px;
+
+  margin-inline: auto;
 }
 
+/* =========================
+   CONTENT BLOCK (MATCHES hero-content)
+========================= */
+
+.community-hero-content {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 28px;
+}
+
+/* =========================
+   TYPOGRAPHY WIDTH SYSTEM
+========================= */
+
 .community-main-heading {
-  margin-top: 20px;
+  max-width: 850px;
 }
 
 .community-subtext {
-  max-width: 750px;
-  margin-top: 24px;
+  max-width: 760px;
 }
+
+/* =========================
+   ACTION BUTTON SYSTEM (MATCHES hero-actions)
+========================= */
 
 .community-hero-buttons {
   display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
+
+  align-items: center;
   justify-content: center;
 
-  margin-top: 32px;
+  flex-wrap: wrap;
+
+  gap: 16px;
 }
 
-/* optional polish */
-.community-hero-center {
-  padding-top: 40px;
-}
-.community-hero-center {
-  position: relative;
-}
-
-/* PREMIUM GLOW */
+/* =========================
+   PREMIUM BACKGROUND GLOW (STANDARDIZED)
+========================= */
 
 .community-hero-center::before {
   content: "";
 
   position: absolute;
 
-  width: 500px;
-  height: 500px;
+  top: -140px;
+
+  width: 520px;
+  height: 520px;
 
   background:
     radial-gradient(
@@ -50,9 +87,38 @@
       transparent 70%
     );
 
-  top: -120px;
+  filter: blur(40px);
 
   z-index: -1;
 
-  filter: blur(40px);
+  pointer-events: none;
+}
+
+/* =========================
+   RESPONSIVE (MATCH HERO SYSTEM)
+========================= */
+
+@media (max-width: 768px) {
+  .community-hero-section {
+    padding-top: 150px;
+    padding-bottom: 110px;
+  }
+
+  .community-hero-center {
+    gap: 28px;
+  }
+
+  .community-hero-content {
+    gap: 22px;
+  }
+
+  .community-hero-buttons {
+    width: 100%;
+
+    flex-direction: column;
+  }
+
+  .community-hero-buttons button {
+    width: 100%;
+  }
 }

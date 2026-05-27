@@ -2,8 +2,10 @@
   position: relative;
 }
 
-/* MAIN CTA BOX */
+/* MAIN CTA BOX (MATCH HOME GLASS CARD SYSTEM) */
 .final-cta-box {
+  position: relative;
+
   padding: 64px;
   border-radius: 32px;
 
@@ -23,11 +25,14 @@
   flex-direction: column;
   gap: 28px;
 
-  transition: transform 0.3s ease;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+
+  animation: floatBox 6s ease-in-out infinite;
 }
 
 .final-cta-box:hover {
   transform: translateY(-6px);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.12);
 }
 
 /* TEXT */
@@ -51,22 +56,7 @@
   opacity: 0.85;
 }
 
-/* RESPONSIVE */
-@media (max-width: 768px) {
-  .final-cta-box {
-    padding: 40px 20px;
-  }
-}
-.final-cta-box {
-  position: relative;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-/* subtle hover lift */
-.final-cta-box:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.12);
-}
+/* FLOAT ANIMATION */
 @keyframes floatBox {
   0%, 100% {
     transform: translateY(0px);
@@ -76,6 +66,17 @@
   }
 }
 
-.final-cta-box {
-  animation: floatBox 6s ease-in-out infinite;
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .final-cta-box {
+    padding: 40px 20px;
+  }
+
+  .final-cta-buttons {
+    flex-direction: column;
+  }
+
+  .final-cta-buttons button {
+    width: 100%;
+  }
 }
