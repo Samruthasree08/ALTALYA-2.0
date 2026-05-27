@@ -14,6 +14,7 @@ export const featuredCourses = [
       "Industry Design Practices",
     ],
     cta: "Explore Program",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
 
   },
 
@@ -32,6 +33,7 @@ export const featuredCourses = [
       "Industry DevOps Exposure",
     ],
     cta: "Start Your Cloud Journey",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -49,6 +51,7 @@ export const featuredCourses = [
       "Enterprise DevOps Skills",
     ],
     cta: "Become a DevOps Engineer",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -66,6 +69,7 @@ export const featuredCourses = [
       "Data-Driven Technologies",
     ],
     cta: "Explore AI & ML",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -83,6 +87,7 @@ export const featuredCourses = [
       "Real Industry Projects",
     ],
     cta: "Build with AI",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -100,6 +105,7 @@ export const featuredCourses = [
       "Real App Development",
     ],
     cta: "Start App Development",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -117,6 +123,7 @@ export const featuredCourses = [
       "Real-Time Web Projects",
     ],
     cta: "Become a Full Stack Developer",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   {
@@ -134,6 +141,7 @@ export const featuredCourses = [
       "Project-Based Learning",
     ],
     cta: "Learn Python Full Stack",
+    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
   },
 
   

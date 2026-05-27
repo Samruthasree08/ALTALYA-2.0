@@ -3,37 +3,71 @@
 import {
   createContext,
   useContext,
+  useEffect,
   useState,
 } from "react";
 
-const AuthContext = createContext<any>(null);
+import {
+  onAuthStateChanged,
+  signOut,
+  User,
+} from "firebase/auth";
+
+import { auth } from "@/lib/firebase";
+
+type AuthContextType = {
+  user: User | null;
+  loading: boolean;
+  isLoggedIn: boolean;
+  openAuth: boolean;
+  setOpenAuth: (value: boolean) => void;
+  logout: () => Promise<void>;
+};
+
+const AuthContext =
+  createContext<AuthContextType | null>(
+    null
+  );
 
 export function AuthProvider({
   children,
-}: any) {
-  const [isLoggedIn, setIsLoggedIn] =
-    useState(false);
+}: {
+  children: React.ReactNode;
+}) {
+  const [user, setUser] =
+    useState<User | null>(null);
+
+  const [loading, setLoading] =
+    useState(true);
 
   const [openAuth, setOpenAuth] =
     useState(false);
 
-  const login = () => {
-    setIsLoggedIn(true);
+  useEffect(() => {
+    const unsubscribe =
+      onAuthStateChanged(
+        auth,
+        (firebaseUser) => {
+          setUser(firebaseUser);
+          setLoading(false);
+        }
+      );
 
-    setOpenAuth(false);
-  };
+    return () => unsubscribe();
+  }, []);
 
-  const logout = () => {
-    setIsLoggedIn(false);
+  const logout = async () => {
+    await signOut(auth);
   };
 
   return (
     <AuthContext.Provider
       value={{
-        isLoggedIn,
+        user,
+        loading,
+        isLoggedIn: !!user,
         openAuth,
         setOpenAuth,
-        login,
         logout,
       }}
     >
@@ -42,5 +76,15 @@ export function AuthProvider({
   );
 }
 
-export const useAuth = () =>
-  useContext(AuthContext);
+export function useAuth() {
+  const context =
+    useContext(AuthContext);
+
+  if (!context) {
+    throw new Error(
+      "useAuth must be used inside AuthProvider"
+    );
+  }
+
+  return context;
+}

@@ -1,24 +1,28 @@
 "use client";
+
 import { useState } from "react";
 import InternshipModal from "./InternshipModal";
-import InternshipApplyButton from "@/components/actions/InternshipApplyButton";
-export default function ProgramsSection() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [selectedInternship, setSelectedInternship] = useState("");
 
-  const openModal = (title: string) => {
-    setSelectedInternship(title);
-    setIsModalOpen(true);
+type Internship = {
+  title: string;
+  formLink: string;
+};
+
+export default function ProgramsSection() {
+  const [selectedInternship, setSelectedInternship] =
+    useState<Internship | null>(null);
+
+  const openModal = (internship: Internship) => {
+    setSelectedInternship(internship);
   };
 
   const closeModal = () => {
-    setIsModalOpen(false);
+    setSelectedInternship(null);
   };
 
   return (
     <section className="section-spacing container-width">
-      
-      {/* FORCE HORIZONTAL LAYOUT */}
+
       <div
         className="card-grid"
         style={{
@@ -27,25 +31,22 @@ export default function ProgramsSection() {
         }}
       >
 
-        {/* =========================
-            TRACK 01
-        ========================== */}
+        {/* TRACK 01 */}
         <div className="glow-card">
 
-          <p className="eyebrow">
-            Track 01 — Training Program
-          </p>
+          <p className="eyebrow">Track 01 — Training Program</p>
 
           <h2 className="card-heading">
             Skill Development Internship
           </h2>
+
           <div className="internship-image-wrapper">
-  <img
-    src="/internships/skill.jpg"
-    alt="Skill Internship"
-    className="internship-image"
-  />
-</div>
+            <img
+              src="/internships/skill.jpg"
+              alt="Skill Internship"
+              className="internship-image"
+            />
+          </div>
 
           <p className="body-text">
             Structured training with expert mentors, at your own pace
@@ -53,75 +54,69 @@ export default function ProgramsSection() {
 
           <p className="body-text">
             This program is built for learners who want a guided,
-            curriculum-driven experience. You'll receive expert instruction,
-            access to curated resources, and one-on-one mentoring.
-          </p>
-
-          
-
-          <p className="body-text">
-            <strong>Ideal for:</strong> Students, Beginners & Career Switchers
+            curriculum-driven experience.
           </p>
 
           <button
-  className="primary-button"
-  onClick={() => openModal("Skill Development Internship")}
->
-  Learn More
-</button>
+            className="primary-button"
+            onClick={() =>
+              openModal({
+                title: "Skill Development Internship",
+                formLink:
+                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform"
+              })
+            }
+          >
+            Learn More
+          </button>
         </div>
 
-        {/* =========================
-            TRACK 02
-        ========================== */}
+        {/* TRACK 02 */}
         <div className="glow-card">
 
-          <p className="eyebrow">
-            Track 02 — Project-Based Program
-          </p>
+          <p className="eyebrow">Track 02 — Project-Based Program</p>
 
           <h2 className="card-heading">
             Industry Project Internship
           </h2>
-  <div className="internship-image-wrapper">
-  <img
-    src="/internships/product.jpg"
-    alt="Product Internship"
-    className="internship-image"
-  />
-</div>
+
+          <div className="internship-image-wrapper">
+            <img
+              src="/internships/product.jpg"
+              alt="Product Internship"
+              className="internship-image"
+            />
+          </div>
 
           <p className="body-text">
-            Work on real projects. We act as your project manager.
-          </p>
-
-          <p className="body-text">
-            Step into real-world execution with live projects, deadlines,
-            reviews, and structured feedback cycles.
-          </p>
-
-          
-
-          <p className="body-text">
-            <strong>Ideal for:</strong> Graduates, Professionals & Self-starters
+            Work on real projects with structured feedback cycles.
           </p>
 
           <button
-  className="primary-button"
-  onClick={() => openModal("Industry Project Internship")}
->
-  Learn More
-</button>
+            className="primary-button"
+            onClick={() =>
+              openModal({
+                title: "Industry Project Internship",
+                formLink:
+                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform"
+              })
+            }
+          >
+            Learn More
+          </button>
         </div>
 
       </div>
+
+      {/* MODAL */}
       {selectedInternship && (
-  <InternshipModal
-    title={selectedInternship}
-    onClose={() => setSelectedInternship("")}
-  />
-)}
-<InternshipApplyButton />
+        <InternshipModal
+          title={selectedInternship.title}
+          formLink={selectedInternship.formLink}
+          onClose={closeModal}
+        />
+      )}
+
     </section>
   );
 }

@@ -1,38 +1,31 @@
 "use client";
 
-import AuthModal from "@/components/auth/AuthModal";
-import { useAuth } from "@/components/auth/AuthProvider";
+import { useAuth }
+from "@/components/auth/AuthProvider";
 
 export default function LoginButton() {
   const {
-    openAuth,
-    setOpenAuth,
     isLoggedIn,
+    setOpenAuth,
+    user,
     logout,
   } = useAuth();
 
-  return (
-    <>
-      {isLoggedIn ? (
-        <button
-          className="primary-button"
-          onClick={logout}
-        >
-          Logout
-        </button>
-      ) : (
-        <button
-          className="primary-button"
-          onClick={() => setOpenAuth(true)}
-        >
-          Login
-        </button>
-      )}
+  if (isLoggedIn) {
+    return (
+      <button onClick={logout}>
+        {user?.displayName || "Logout"}
+      </button>
+    );
+  }
 
-      <AuthModal
-        isOpen={openAuth}
-        onClose={() => setOpenAuth(false)}
-      />
-    </>
+  return (
+    <button
+      onClick={() =>
+        setOpenAuth(true)
+      }
+    >
+      Login
+    </button>
   );
 }

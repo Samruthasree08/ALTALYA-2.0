@@ -1,0 +1,115 @@
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 999;
+}
+
+.auth-modal {
+  width: 400px;
+  background: #111;
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  position: relative;
+
+  color: white;
+}
+
+.auth-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  background: transparent;
+  border: none;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-size: 18px;
+}
+
+.auth-title {
+  font-size: 28px;
+  font-weight: 700;
+
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: #aaa;
+
+  margin-bottom: 24px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-field input {
+  height: 50px;
+
+  border-radius: 12px;
+  border: 1px solid #333;
+
+  background: #1a1a1a;
+
+  color: white;
+
+  padding: 0 16px;
+}
+
+.auth-submit,
+.google-btn {
+  height: 50px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #ff7a3d;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.google-btn {
+  margin-top: 16px;
+  width: 100%;
+}
+
+.auth-switch {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+
+  color: #ff7a3d;
+
+  cursor: pointer;
+
+  margin-left: 6px;
+}
