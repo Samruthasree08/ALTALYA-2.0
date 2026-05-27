@@ -21,12 +21,5 @@ export default function CourseRegisterButton() {
     );
   };
 
-  return (
-    <button
-      className="primary-button"
-      onClick={handleRegister}
-    >
-      Register Now
-    </button>
-  );
+
 }

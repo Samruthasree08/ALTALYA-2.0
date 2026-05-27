@@ -21,12 +21,5 @@ export default function InternshipApplyButton() {
     );
   };
 
-  return (
-    <button
-      className="primary-button"
-      onClick={handleApply}
-    >
-      Apply Now
-    </button>
-  );
+
 }

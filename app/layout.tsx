@@ -3,7 +3,13 @@ import { Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import SmoothScroll from "@/components/animations/smooth-scroll";
 import Navbar from "@/components/layout/Navbar";
-import { AuthProvider } from "@/components/auth/AuthProvider";
+import {
+  AuthProvider,
+} from "@/components/auth/AuthProvider";
+
+
+import AuthModalWrapper
+from "@/components/auth/AuthModalWrapper";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -24,9 +30,10 @@ export default function RootLayout({
     <html lang="en">
       <body className={spaceGrotesk.variable}>
         <AuthProvider>
-          <SmoothScroll />
-          <Navbar />
-          {children}
+        <AuthModalWrapper />
+        <SmoothScroll />
+        <Navbar />
+        {children}
         </AuthProvider>
       </body>
     </html>
