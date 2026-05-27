@@ -1,0 +1,100 @@
+{
+  "title": "Privacy Policy",
+  "company": "Altalya Solutions Pvt Ltd",
+  "intro": "Company: Altalya Solutions Pvt Ltd (“Altalya”, “we”, “us”, “our”)",
+
+  "sections": [
+    {
+      "id": 1,
+      "heading": "Introduction",
+      "content": [
+        "Altalya Solutions Pvt Ltd is a technology and education company that provides software development, system integration, and digital learning solutions.",
+        "Our services include:",
+        "Custom web and mobile application development",
+        "Cloud, API, and enterprise system integrations",
+        "Educational and upskilling programs (edtech)",
+        "Communication and automation solutions powered by platforms such as the WhatsApp Business Cloud API",
+        "We value your trust and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard information across all our products, platforms, and services."
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "Information We Collect",
+      "content": [
+        "a. Account & Business Information",
+        "Name, company name, contact number, and email address.",
+        "Information provided during onboarding or inquiry.",
+        "b. Learning & Student Information",
+        "Registration data for courses or workshops.",
+        "Assessment scores, feedback, and progress reports.",
+        "c. Project & Service Information",
+        "Technical and business requirements shared during consulting, integration, or development projects.",
+        "API credentials or tokens (for connected services such as WhatsApp, AWS, etc.).",
+        "d. Technical Data",
+        "IP address, browser type, OS, and device identifiers.",
+        "Usage logs for security and performance monitoring.",
+        "e. Communication Data",
+        "Support requests, emails, or chat history."
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "How We Use Your Information",
+      "content": [
+        "Provide, operate, and maintain our software, integration, and educational services.",
+        "Communicate updates, support information, and learning progress.",
+        "Deliver personalized experiences and improve our offerings.",
+        "Manage platform integrations (API, Cloud, LMS, etc.).",
+        "Comply with legal obligations and maintain system security.",
+        "We do not sell or rent personal data to any third party."
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "Data Sharing & Third Parties",
+      "content": [
+        "We may share information only when necessary, including with:",
+        "Technology partners (Meta, AWS, Google Cloud)",
+        "Payment processors",
+        "Learning management or communication platforms",
+        "Each third-party service is governed by its own privacy policy."
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "Data Security",
+      "content": [
+        "We employ administrative, technical, and physical safeguards to protect data.",
+        "Sensitive information is SSL-encrypted and stored on secure, access-controlled servers."
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "Your Rights",
+      "content": [
+        "You may request to:",
+        "Access, correct, or delete your information.",
+        "Withdraw consent for processing.",
+        "Request data export or portability.",
+        "Contact us at: systems@altalya.com"
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "Data Retention",
+      "content": [
+        "We retain data only as long as required for business, educational, or legal purposes.",
+        "Inactive accounts or outdated data are deleted as per policy."
+      ]
+    },
+    {
+      "id": 8,
+      "heading": "Updates to This Policy",
+      "content": [
+        "We may update this Policy to reflect new services or regulatory requirements.",
+        "The latest version is always available at:",
+        "https://altalya.com/privacy"
+      ]
+    }
+  ]
+}

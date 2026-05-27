@@ -28,13 +28,12 @@ export default function HeroSection() {
           <Reveal>
             <div className="hero-actions">
 
-              <Button>
-                Explore Courses →
-              </Button>
-
-              <Button variant="secondary">
-                See how it works
-              </Button>
+              <button
+                className="primary-button"
+                onClick={() => window.location.href = "/courses"}
+              >
+                Explore Courses
+              </button>
 
             </div>
           </Reveal>

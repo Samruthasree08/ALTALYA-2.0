@@ -38,7 +38,6 @@ export default function WorldTransformingSection() {
 
               <p className="timeline-text">
                 Machines replaced muscle.
-                Factories replaced farms.
               </p>
             </div>
 
@@ -54,7 +53,6 @@ export default function WorldTransformingSection() {
 
               <p className="timeline-text">
                 Software replaced paperwork.
-                Internet replaced distance.
               </p>
             </div>
 
@@ -78,13 +76,8 @@ export default function WorldTransformingSection() {
 
           {/* Closing line */}
           <div className="future-closing">
-            Every era had people who adapted early.
-            <br />
-            They built the world everyone else lived in.
-            <br />
-            <span>
-              Be that person.
-            </span>
+            The people who adapt early shape the future.
+            <span> Be the one.</span>
           </div>
 
         </div>

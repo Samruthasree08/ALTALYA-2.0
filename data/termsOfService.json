@@ -1,0 +1,91 @@
+{
+  "title": "Terms of Service",
+  "company": "Altalya Solutions Pvt Ltd",
+  "intro": "Company: Altalya Solutions Pvt Ltd (“Altalya”, “we”, “us”, “our”)",
+
+  "sections": [
+    {
+      "id": 1,
+      "heading": "Overview",
+      "content": [
+        "These Terms of Service (“Terms”) govern your access to and use of Altalya’s products, services, and platforms, including but not limited to:",
+        "Web and mobile application development projects",
+        "Cloud and API integration services",
+        "Edtech programs and online learning platforms",
+        "Marketing automation and communication tools (including WhatsApp Business API integrations)",
+        "By using our services, you agree to comply with these Terms and all applicable laws."
+      ]
+    },
+    {
+      "id": 2,
+      "heading": "Eligibility",
+      "content": [
+        "You must be at least 18 years old and have the authority to enter into a binding agreement on behalf of yourself or your organization."
+      ]
+    },
+    {
+      "id": 3,
+      "heading": "Use of Services",
+      "content": [
+        "You agree to:",
+        "Provide accurate and complete information when engaging with Altalya.",
+        "Use our services only for lawful purposes.",
+        "Respect intellectual property rights and avoid plagiarism or unauthorized distribution.",
+        "Not misuse API, integration, or automation features for unsolicited messaging, spam, or illegal activity."
+      ]
+    },
+    {
+      "id": 4,
+      "heading": "Service Deliverables",
+      "content": [
+        "For development, integration, or educational services:",
+        "Deliverables, timelines, and payments will be governed by mutually agreed project or course documents.",
+        "Altalya retains intellectual property ownership until full payment is received."
+      ]
+    },
+    {
+      "id": 5,
+      "heading": "Fees & Payments",
+      "content": [
+        "Fees will be outlined in proposals, subscription plans, or invoices.",
+        "All payments are non-refundable unless otherwise agreed in writing."
+      ]
+    },
+    {
+      "id": 6,
+      "heading": "Intellectual Property",
+      "content": [
+        "All trademarks, code, designs, and educational materials provided by Altalya remain our property unless explicitly transferred.",
+        "Clients retain ownership of their proprietary business data."
+      ]
+    },
+    {
+      "id": 7,
+      "heading": "Limitation of Liability",
+      "content": [
+        "Altalya is not liable for:",
+        "Indirect, incidental, or consequential damages.",
+        "Third-party platform downtime (e.g., Meta, AWS, payment gateways).",
+        "Loss of data due to misuse or third-party interference."
+      ]
+    },
+    {
+      "id": 8,
+      "heading": "Termination",
+      "content": [
+        "We may suspend or terminate access if you:",
+        "Violate these Terms.",
+        "Misuse our products or integrations.",
+        "Engage in unethical or illegal practices.",
+        "You may terminate your engagement with us by written notice to systems@altalya.com."
+      ]
+    },
+    {
+      "id": 9,
+      "heading": "Governing Law",
+      "content": [
+        "These Terms are governed by the laws of India, and disputes shall be subject to the jurisdiction of Tamil Nadu, India."
+      ]
+    }
+  ]
+}
