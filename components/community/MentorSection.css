@@ -1,0 +1,132 @@
+.mentor-header {
+  max-width: 850px;
+}
+
+.mentor-subtext {
+  margin-top: 20px;
+  max-width: 700px;
+}
+
+/* GRID */
+.mentor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 60px; /* reduced */
+}
+
+/* CARD */
+.mentor-card {
+  min-height: 220px; /* reduced */
+  padding: 30px;     /* compact */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ROLE */
+.mentor-role {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* DESCRIPTION */
+.mentor-description {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* BUTTON */
+.mentor-button {
+  margin-top: 18px;
+  min-height: 48px;
+  padding-inline: 20px;
+}
+
+/* MODAL */
+.mentor-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.mentor-modal {
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 24px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.18);
+}
+
+.mentor-modal-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.mentor-modal-name {
+  font-size: 1.4rem;
+}
+
+.mentor-modal-role {
+  color: var(--color-cyan);
+  font-weight: 600;
+}
+
+.mentor-company,
+.mentor-location {
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+.mentor-modal-description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .mentor-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* mentor image hover pop */
+.mentor-card img {
+  transition: transform 0.3s ease;
+}
+
+.mentor-card:hover img {
+  transform: scale(1.05);
+}
+.mentor-modal-overlay {
+  animation: fadeIn 0.25s ease;
+}
+
+.mentor-modal {
+  animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

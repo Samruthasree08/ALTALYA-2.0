@@ -1,0 +1,81 @@
+.final-cta-section {
+  position: relative;
+}
+
+/* MAIN CTA BOX */
+.final-cta-box {
+  padding: 64px;
+  border-radius: 32px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(14,165,233,0.10),
+    rgba(255,255,255,0.92)
+  );
+
+  border: 1px solid rgba(14,165,233,0.18);
+
+  box-shadow: 0 25px 80px rgba(15,23,42,0.10);
+
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+
+  transition: transform 0.3s ease;
+}
+
+.final-cta-box:hover {
+  transform: translateY(-6px);
+}
+
+/* TEXT */
+.final-cta-text {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* BUTTONS */
+.final-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+/* NOTE */
+.final-note {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .final-cta-box {
+    padding: 40px 20px;
+  }
+}
+.final-cta-box {
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* subtle hover lift */
+.final-cta-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 80px rgba(15, 23, 42, 0.12);
+}
+@keyframes floatBox {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.final-cta-box {
+  animation: floatBox 6s ease-in-out infinite;
+}

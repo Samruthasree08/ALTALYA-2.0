@@ -1,0 +1,85 @@
+.testimonials-header {
+  max-width: 850px;
+}
+
+.testimonials-header p {
+  margin-top: 18px;
+}
+
+/* CARD */
+.testimonial-card {
+  width: 300px;
+
+  flex: 0 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 6px;
+
+  padding: 40px;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-6px);
+}
+
+/* TOP */
+.testimonial-top {
+  margin-bottom: 2px; 
+}
+
+.card-heading {
+  margin: 0; 
+}
+
+/* ROLE */
+.testimonial-role {
+  margin-top: 1px;   
+  margin-bottom: 2px; 
+  font-size: 0.9rem;
+  color: var(--color-muted);
+}
+
+/* MESSAGE */
+.testimonial-message {
+  margin-top: 2px;  
+  line-height: 1.5;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .testimonial-card {
+    min-height: auto;
+  }
+}
+
+/* MARQUEE */
+.testimonial-marquee {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 60px;
+  width: max-content;
+  animation: scroll 12s linear infinite;
+}
+
+/* Pause on hover */
+.testimonial-marquee:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

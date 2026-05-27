@@ -1,0 +1,41 @@
+.career-header {
+  max-width: 850px;
+}
+
+.career-header p {
+  margin-top: 18px;
+}
+
+/* CARD */
+.career-card {
+  min-height: 200px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  padding: 26px;
+}
+
+/* DESCRIPTION */
+.career-desc {
+  margin-top: 14px;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* HOVER */
+.career-card {
+  transition: transform 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-6px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .career-card {
+    min-height: auto;
+  }
+}

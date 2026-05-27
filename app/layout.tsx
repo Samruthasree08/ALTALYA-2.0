@@ -4,7 +4,7 @@ import "./globals.css";
 import SmoothScroll from "@/components/animations/smooth-scroll";
 import Navbar from "@/components/layout/Navbar";
 import { AuthProvider } from "@/components/auth/AuthProvider";
-
+import Chatbot from "@/components/chatbot/Chatbot";
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-space",
@@ -27,6 +27,7 @@ export default function RootLayout({
           <SmoothScroll />
           <Navbar />
           {children}
+          <Chatbot />
         </AuthProvider>
       </body>
     </html>

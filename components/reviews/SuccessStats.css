@@ -1,0 +1,58 @@
+.stats-header {
+  max-width: 850px;
+}
+
+.stats-heading {
+  margin-top: 20px;
+}
+
+.stats-subtext {
+  margin-top: 24px;
+  max-width: 700px;
+}
+
+/* CARD */
+.stats-card {
+  min-height: 240px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* NUMBER */
+.stats-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+
+  margin-bottom: 18px;
+
+  color: var(--color-white);
+}
+
+/* DESCRIPTION */
+.stats-description {
+  margin-top: 16px;
+
+  line-height: 1.8;
+}
+
+/* HOVER EFFECT */
+.stats-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-6px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .stats-number {
+    font-size: 2rem;
+  }
+
+}

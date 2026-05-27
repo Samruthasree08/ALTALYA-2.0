@@ -1,0 +1,118 @@
+.alumni-header {
+  max-width: 900px;
+}
+
+.alumni-title {
+  max-width: 850px;
+}
+
+.alumni-subtext {
+  margin-top: 20px;
+  max-width: 700px;
+}
+
+.alumni-card {
+  min-height: 320px;
+}
+
+.alumni-top {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.alumni-badge {
+  width: fit-content;
+
+  padding:
+    8px
+    14px;
+
+  border-radius: 999px;
+
+  background: rgba(14,165,233,0.08);
+
+  color: var(--color-cyan);
+
+  font-size: 0.82rem;
+
+  font-weight: 600;
+}
+
+.alumni-name {
+  font-size: 1.35rem;
+}
+
+.alumni-role {
+  font-size: 0.92rem;
+  color: var(--color-muted);
+}
+
+.alumni-content {
+  margin-top: 8px;
+}
+
+.alumni-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.alumni-btn {
+  min-height: 48px;
+  padding-inline: 22px;
+}
+
+@media (max-width: 768px) {
+
+  .alumni-card {
+    min-height: auto;
+  }
+
+}
+/* SUCCESS POPUP */
+
+.success-popup {
+  position: fixed;
+
+  bottom: 30px;
+  right: 30px;
+
+  background: #0f172a;
+  color: white;
+
+  padding: 16px 24px;
+
+  border-radius: 14px;
+
+  font-size: 0.95rem;
+
+  box-shadow:
+    0 10px 40px rgba(15,23,42,0.25);
+
+  z-index: 9999;
+
+  animation: popupFade 0.3s ease;
+}
+
+@keyframes popupFade {
+
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+.alumni-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.alumni-card:hover {
+  box-shadow: 0 25px 60px rgba(15, 23, 42, 0.12);
+}

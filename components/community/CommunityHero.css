@@ -1,0 +1,58 @@
+.community-hero-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.community-main-heading {
+  margin-top: 20px;
+}
+
+.community-subtext {
+  max-width: 750px;
+  margin-top: 24px;
+}
+
+.community-hero-buttons {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  margin-top: 32px;
+}
+
+/* optional polish */
+.community-hero-center {
+  padding-top: 40px;
+}
+.community-hero-center {
+  position: relative;
+}
+
+/* PREMIUM GLOW */
+
+.community-hero-center::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  background:
+    radial-gradient(
+      rgba(14,165,233,0.12),
+      transparent 70%
+    );
+
+  top: -120px;
+
+  z-index: -1;
+
+  filter: blur(40px);
+}

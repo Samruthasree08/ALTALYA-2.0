@@ -1,0 +1,62 @@
+.reviews-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.reviews-heading {
+  margin-top: 28px;
+  max-width: 900px;
+}
+
+.reviews-subtext {
+  margin-top: 28px;
+  max-width: 760px;
+}
+
+
+/* OPTIONAL PREMIUM FEEL */
+.reviews-hero {
+  position: relative;
+}
+
+.reviews-hero::before {
+  content: "";
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  background: radial-gradient(
+    rgba(14,165,233,0.10),
+    transparent 70%
+  );
+
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  filter: blur(60px);
+
+  z-index: -1;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .reviews-heading {
+    max-width: 100%;
+  }
+
+  .reviews-subtext {
+    max-width: 100%;
+  }
+
+}
+.reviews-hero .eyebrow {
+  margin-top: 55px; /* adjust 8px–20px based on feel */
+}

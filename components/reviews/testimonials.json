@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Priya Sharma",
+    "role": "Frontend Developer",
+    "company": "Zoho",
+    "message": "The mentorship and project-based learning helped me confidently crack interviews and build real-world UI systems."
+  },
+  {
+    "name": "Arjun Kumar",
+    "role": "Backend Engineer",
+    "company": "Freshworks",
+    "message": "I learned system design through real guidance and got referral support from the community network."
+  },
+  {
+    "name": "Nithya Raman",
+    "role": "AI Engineer",
+    "company": "Amazon",
+    "message": "Working on real AI projects inside the community helped me understand production-level GenAI systems."
+  },
+  {
+    "name": "Rahul S",
+    "role": "Full Stack Developer",
+    "company": "Startup",
+    "message": "From zero experience to building full stack apps — the structured learning path made everything clear."
+  }
+]
