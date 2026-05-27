@@ -373,6 +373,7 @@ p {
   );
 
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
@@ -600,5 +601,127 @@ p {
 
   .navbar-logo-image {
     height: 34px;
+  }
+}
+
+/* =========================
+   FINAL CTA SECTION
+========================= */
+
+.final-cta-section {
+  position: relative;
+
+  padding-top: 130px;
+  padding-bottom: 140px;
+
+  overflow: hidden;
+}
+
+/* BACKGROUND GLOW */
+
+.final-cta-section::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(14,165,233,0.12),
+      transparent 45%
+    );
+
+  pointer-events: none;
+}
+
+/* WRAPPER */
+
+.final-cta-wrapper {
+  position: relative;
+
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  gap: 30px;
+
+  max-width: 950px;
+
+  margin-inline: auto;
+}
+
+/* HEADING */
+
+.final-cta-heading {
+  max-width: 850px;
+
+  line-height: 1.02;
+}
+
+/* SUBLINE */
+
+.final-cta-subline {
+  max-width: 760px;
+}
+
+/* BUTTON */
+
+.final-cta-button {
+  margin-top: 8px;
+
+  min-width: 320px;
+
+  min-height: 62px;
+
+  font-size: 1rem;
+
+  box-shadow:
+    0 0 40px rgba(14,165,233,0.18);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.final-cta-button:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 0 60px rgba(14,165,233,0.3);
+}
+
+/* MICRO TEXT */
+
+.final-cta-micro {
+  font-size: 0.82rem;
+
+  letter-spacing: 0.04em;
+
+  color: var(--color-muted);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .final-cta-section {
+    padding-top: 100px;
+    padding-bottom: 110px;
+  }
+
+  .final-cta-wrapper {
+    gap: 24px;
+  }
+
+  .final-cta-button {
+    width: 100%;
+
+    min-width: auto;
   }
 }

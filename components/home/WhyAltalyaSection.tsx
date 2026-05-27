@@ -1,6 +1,17 @@
+"use client";
+
+import { useState } from "react";
+
+import QuizModal from "@/components/quiz/QuizModal";
+
 export default function WhyAltalyaSection() {
+
+  const [showQuiz, setShowQuiz] = useState(false);
   return (
-    <section className="why-altalya-section">
+    <section
+      id="why-altalya"
+      className="why-altalya-section"
+    >
       <div className="container-width">
 
         <div className="why-altalya-content">
@@ -22,9 +33,7 @@ export default function WhyAltalyaSection() {
             </h2>
 
             <p className="why-altalya-subline">
-              No videos. No waiting. Just live experts,
-              real feedback, and a community that gets
-              you placed.
+              Live learning. Real mentors. Career-focused training.
             </p>
 
           </div>
@@ -35,15 +44,12 @@ export default function WhyAltalyaSection() {
             {/* Card 1 */}
             <div className="why-card">
 
-             
-
               <h3 className="why-card-title">
                 Live. Not Recorded.
               </h3>
 
               <p className="why-card-text">
-                Every session happens in real-time.
-                You learn, ask, grow — live.
+                Learn live with real interaction.
               </p>
 
             </div>
@@ -51,16 +57,12 @@ export default function WhyAltalyaSection() {
             {/* Card 2 */}
             <div className="why-card">
 
-              
-
               <h3 className="why-card-title">
                 Mentors, Not Teachers.
               </h3>
 
               <p className="why-card-text">
-                Our trainers work in the industry
-                right now. They teach what companies
-                actually hire for.
+               Learn from professionals building real products.
               </p>
 
             </div>
@@ -68,14 +70,12 @@ export default function WhyAltalyaSection() {
             {/* Card 3 */}
             <div className="why-card">
 
-
               <h3 className="why-card-title">
                 Placed, Not Just Certified.
               </h3>
 
               <p className="why-card-text">
-                We connect you to our hiring network
-                until you land the job you trained for.
+                Training focused on actual placements.
               </p>
 
             </div>
@@ -106,7 +106,22 @@ export default function WhyAltalyaSection() {
             </div>
 
           </div>
+          {/* Quiz CTA */}
 
+          <div className="why-altalya-quiz-cta">
+
+            <button
+              className="primary-button"
+              onClick={() => setShowQuiz(true)}
+            >
+              Not Sure Which Course To Choose?
+            </button>
+
+          </div>
+          <QuizModal
+            isOpen={showQuiz}
+            onClose={() => setShowQuiz(false)}
+          />
         </div>
       </div>
     </section>

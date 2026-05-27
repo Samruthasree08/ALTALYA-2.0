@@ -6,7 +6,7 @@ export default function WhyLearnAI() {
   return (
     <Section>
       <Container>
-        <div className="content-spacing">
+        <div className="content-spacing why-ai-compact">
 
           {/* Eyebrow */}
           <Reveal>
@@ -17,7 +17,7 @@ export default function WhyLearnAI() {
 
           {/* Main Headline */}
           <Reveal>
-            <div className="content-spacing">
+            <div className="content-spacing why-ai-compact">
 
               <div className="massive-stat">
                 65%
@@ -37,10 +37,10 @@ export default function WhyLearnAI() {
 
           {/* Stats Grid */}
           <Reveal>
-            <div className="stats-grid">
+            <div className="mini-stats-grid">
 
               {/* Card 1 */}
-              <div className="glow-card">
+              <div className="mini-stat-card">
                 <div className="stat-card-number">
                   97M+
                 </div>
@@ -51,7 +51,7 @@ export default function WhyLearnAI() {
               </div>
 
               {/* Card 2 */}
-              <div className="glow-card">
+              <div className="mini-stat-card">
                 <div className="stat-card-number">
                   #1
                 </div>
@@ -62,7 +62,7 @@ export default function WhyLearnAI() {
               </div>
 
               {/* Card 3 */}
-              <div className="glow-card">
+              <div className="mini-stat-card">
                 <div className="stat-card-number">
                   ₹8–30L
                 </div>
@@ -73,7 +73,7 @@ export default function WhyLearnAI() {
               </div>
 
               {/* Card 4 */}
-              <div className="glow-card">
+              <div className="mini-stat-card">
                 <div className="stat-card-number">
                   3.5M
                 </div>

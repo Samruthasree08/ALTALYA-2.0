@@ -1,0 +1,62 @@
+[
+  {
+    "minScore": 0,
+    "maxScore": 10,
+    "level": "Beginner",
+    "message": "Perfect starting point for building your fundamentals.",
+    "courses": [
+      "Core Python",
+      "Core Java",
+      "Core PHP",
+      "Database"
+    ]
+  },
+
+  {
+    "minScore": 11,
+    "maxScore": 18,
+    "level": "Foundation Builder",
+    "message": "You are ready to start building real development skills.",
+    "courses": [
+      "Front End Developer",
+      "React Js",
+      "Flutter Developer",
+      "Figma Design Mastery"
+    ]
+  },
+
+  {
+    "minScore": 19,
+    "maxScore": 26,
+    "level": "Intermediate",
+    "message": "You already have strong interest in development and technology.",
+    "courses": [
+      "MERN Stack Developer",
+      "Python Full Stack Developer",
+      "Java Full Stack Developer",
+      "PHP Full Stack Developer"
+    ]
+  },
+
+  {
+    "minScore": 27,
+    "maxScore": 34,
+    "level": "Advanced",
+    "message": "You are ready for highly technical and industry-focused learning.",
+    "courses": [
+      "AI/ML & Data-science",
+      "AWS Cloud Practitioner",
+      "Full-Stack DevOps Engineer"
+    ]
+  },
+
+  {
+    "minScore": 35,
+    "maxScore": 40,
+    "level": "Industry Ready",
+    "message": "You are ready for elite-level engineering and advanced systems.",
+    "courses": [
+      "Full-Stack AI Engineer"
+    ]
+  }
+]

@@ -1,0 +1,111 @@
+[
+  {
+    "id": 1,
+    "question": "Which activity sounds most interesting to you?",
+    "options": [
+      { "text": "Designing apps and interfaces", "score": 1 },
+      { "text": "Building websites", "score": 2 },
+      { "text": "Working with AI and smart systems", "score": 3 },
+      { "text": "Managing servers and cloud systems", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 2,
+    "question": "How comfortable are you with coding?",
+    "options": [
+      { "text": "I have never coded before", "score": 1 },
+      { "text": "I know basic programming", "score": 2 },
+      { "text": "I can build small projects", "score": 3 },
+      { "text": "I already build advanced applications", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 3,
+    "question": "Which subject do you enjoy the most?",
+    "options": [
+      { "text": "Creativity & visuals", "score": 1 },
+      { "text": "Logic & coding", "score": 2 },
+      { "text": "Data & AI", "score": 3 },
+      { "text": "Infrastructure & systems", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 4,
+    "question": "What type of projects excite you?",
+    "options": [
+      { "text": "UI/UX design projects", "score": 1 },
+      { "text": "Website and app development", "score": 2 },
+      { "text": "AI chatbots and prediction systems", "score": 3 },
+      { "text": "Cloud deployment and automation", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 5,
+    "question": "Have you used programming languages before?",
+    "options": [
+      { "text": "No", "score": 1 },
+      { "text": "A little", "score": 2 },
+      { "text": "Yes, regularly", "score": 3 },
+      { "text": "I already build production-level projects", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 6,
+    "question": "Which career sounds more attractive?",
+    "options": [
+      { "text": "UI/UX Designer", "score": 1 },
+      { "text": "Full Stack Developer", "score": 2 },
+      { "text": "AI Engineer", "score": 3 },
+      { "text": "DevOps / Cloud Engineer", "score": 4 }
+    ]
+  },
+
+  {
+    "id": 7,
+    "question": "What is HTML mainly used for?",
+    "options": [
+      { "text": "Designing structure of websites", "score": 2 },
+      { "text": "Training AI models", "score": 1 },
+      { "text": "Managing cloud servers", "score": 3 },
+      { "text": "Database storage", "score": 1 }
+    ]
+  },
+
+  {
+    "id": 8,
+    "question": "What does AI mainly do?",
+    "options": [
+      { "text": "Makes systems intelligent", "score": 3 },
+      { "text": "Only designs websites", "score": 1 },
+      { "text": "Only stores data", "score": 1 },
+      { "text": "Only manages hardware", "score": 2 }
+    ]
+  },
+
+  {
+    "id": 9,
+    "question": "Which tool is commonly related to cloud computing?",
+    "options": [
+      { "text": "AWS", "score": 4 },
+      { "text": "Figma", "score": 1 },
+      { "text": "Photoshop", "score": 1 },
+      { "text": "Canva", "score": 1 }
+    ]
+  },
+
+  {
+    "id": 10,
+    "question": "How ready are you to learn advanced technologies?",
+    "options": [
+      { "text": "I want to start slowly", "score": 1 },
+      { "text": "I am ready for intermediate learning", "score": 2 },
+      { "text": "I want challenging projects", "score": 3 },
+      { "text": "I want industry-level mastery", "score": 4 }
+    ]
+  }
+]

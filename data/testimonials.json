@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Mohan Raj",
+    "role": "Frontend Developer",
+    "quote": "I was a fresher with zero experience. Altalya helped me get placed within 3 months."
+  },
+  {
+    "id": 2,
+    "name": "Swetha",
+    "role": "Student",
+    "quote": "I used to think coding was impossible until Altalya made me enjoy solving problems on my own within weeks."
+  },
+  {
+    "id": 3,
+    "name": "Suresh Kannan",
+    "role": "Student",
+    "quote": "The live sessions were interactive, patient, and incredibly supportive throughout the learning journey"
+  }
+]
