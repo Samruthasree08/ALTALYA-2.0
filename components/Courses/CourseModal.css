@@ -1,0 +1,111 @@
+.course-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  backdrop-filter: blur(6px);
+}
+
+.course-modal-box {
+  width: 100%;
+  max-width: 850px;
+
+  background: #ffffff !important;
+
+  border-radius: 32px;
+
+  padding: 48px;
+
+  position: relative;
+
+  border: 1px solid rgba(14, 165, 233, 0.12);
+
+  box-shadow:
+    0 20px 60px rgba(15, 23, 42, 0.12),
+    0 8px 24px rgba(14, 165, 233, 0.08);
+
+  color: #0f172a !important;
+}
+
+.course-modal-box * {
+  color: #0f172a !important;
+}
+
+.course-modal-close {
+  position: absolute;
+
+  top: 24px;
+  right: 24px;
+
+  width: 42px;
+  height: 42px;
+
+  border-radius: 999px;
+
+  border: 1px solid rgba(14, 165, 233, 0.12);
+
+  background: #f8fafc;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s ease;
+}
+
+.course-modal-close:hover {
+  background: #e2e8f0;
+}
+
+.course-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.course-modal-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.course-modal-highlight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.course-modal-dot {
+  width: 10px;
+  height: 10px;
+
+  border-radius: 999px;
+
+  background: #06b6d4;
+
+  flex-shrink: 0;
+}
+
+.course-modal-actions {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+  .course-modal-box {
+    padding: 32px 24px;
+    border-radius: 24px;
+  }
+}

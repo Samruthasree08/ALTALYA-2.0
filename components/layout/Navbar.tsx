@@ -3,6 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import LoginButton from "@/components/buttons/LoginButton";
 
 const links = [
   { name: "Home", href: "/" },
@@ -70,6 +71,7 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
+            <LoginButton />
           </div>
         </nav>
       </header>
