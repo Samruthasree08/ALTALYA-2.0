@@ -109,3 +109,8 @@
     border-radius: 24px;
   }
 }
+.course-modal-actions button {
+  pointer-events: auto;
+  position: relative;
+  z-index: 99999;
+}

@@ -8,6 +8,7 @@ interface CourseModalProps {
     title: string;
     description: string;
     highlights: string[];
+    formLink?: string;
   };
 
   onClose: () => void;
@@ -17,11 +18,29 @@ export default function CourseModal({
   course,
   onClose,
 }: CourseModalProps) {
+
+  const handleRegister = () => {
+
+    console.log("COURSE DATA:", course);
+
+    if (!course?.formLink) {
+
+      alert("Form link missing");
+
+      return;
+
+    }
+
+    window.location.href = course.formLink;
+
+  };
+
   return (
     <div className="course-modal-overlay">
 
       <div className="course-modal-box">
 
+        {/* CLOSE BUTTON */}
         <button
           onClick={onClose}
           className="course-modal-close"
@@ -31,6 +50,7 @@ export default function CourseModal({
 
         <div className="course-modal-content">
 
+          {/* TITLE */}
           <div>
 
             <p className="eyebrow">
@@ -43,10 +63,12 @@ export default function CourseModal({
 
           </div>
 
+          {/* DESCRIPTION */}
           <p className="body-large">
             {course.description}
           </p>
 
+          {/* HIGHLIGHTS */}
           <div className="course-modal-highlights">
 
             <h3 className="card-heading">
@@ -72,9 +94,13 @@ export default function CourseModal({
 
           </div>
 
+          {/* BUTTON */}
           <div className="course-modal-actions">
 
-            <button className="primary-button">
+            <button
+              className="primary-button"
+              onClick={handleRegister}
+            >
               Register Now
             </button>
 

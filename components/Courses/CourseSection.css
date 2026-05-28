@@ -255,3 +255,76 @@
 
   transition: transform 0.5s ease;
 }
+/* =========================
+   TILT CARD SYSTEM
+========================= */
+
+.tilt-card {
+  transform-style: preserve-3d;
+
+  will-change: transform;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.35s ease;
+}
+
+/* Magnetic cursor glow */
+
+.tilt-glow {
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: inherit;
+
+  pointer-events: none;
+
+  overflow: hidden;
+}
+
+.tilt-glow::before {
+  content: "";
+
+  position: absolute;
+
+  width: 240px;
+  height: 240px;
+
+  left: var(--glow-x);
+  top: var(--glow-y);
+
+  transform: translate(-50%, -50%);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(14,165,233,0.14),
+      transparent 70%
+    );
+
+  opacity: 0;
+
+  transition:
+    opacity 0.25s ease;
+
+  filter: blur(10px);
+}
+
+.tilt-card:hover .tilt-glow::before {
+  opacity: 1;
+}
+
+/* Depth layers */
+
+.tilt-card > * {
+  transform: translateZ(30px);
+}
+
+/* Enhanced hover */
+
+.tilt-card:hover {
+  box-shadow:
+    0 25px 60px rgba(15,23,42,0.10),
+    0 0 40px rgba(14,165,233,0.08);
+}

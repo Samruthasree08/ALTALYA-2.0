@@ -4,12 +4,23 @@ import { useState } from "react";
 import { featuredCourses } from "@/data/courses";
 import CourseModal from "./CourseModal";
 import { motion } from "framer-motion";
-import CourseRegisterButton from "@/components/actions/CourseRegisterButton";
 
+import TiltCard from "@/animations/TiltCard";
+
+import {
+  containerVariants,
+  cardVariants,
+} from "@/animations/revealVariants";
 export default function CoursesSection() {
-  const [selectedCourse, setSelectedCourse] = useState<
-    (typeof featuredCourses)[number] | null
-  >(null);
+type SelectedCourse = {
+  course: string;
+  title: string;
+  description: string;
+  highlights: string[];
+};
+
+const [selectedCourse, setSelectedCourse] =
+  useState<SelectedCourse | null>(null);
 
   return (
     <main>
@@ -88,45 +99,70 @@ export default function CoursesSection() {
 
             </div>
             
-            <div className="card-grid">
+            <motion.div
+  className="card-grid"
+  variants={containerVariants}
+  initial="hidden"
+  whileInView="visible"
+  viewport={{ once: true, amount: 0.15 }}
+>
+  {featuredCourses.map((course) => {
+    return (
+      <motion.div
+        key={course.id}
+      >
+        <TiltCard className="glow-card relative overflow-hidden">
 
-              {featuredCourses.map((course) => {
-                return (
-                  <motion.div
-                    key={course.id}
-                    initial={{ opacity: 0, y: 40 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6, delay: course.id * 0.05 }}
-                    viewport={{ once: true }}
-                    className="glow-card relative overflow-hidden"
-                  >
-                    <div className="course-image-wrapper">
-                      <img src={course.image} alt={course.course} className="course-image" />
-                    </div>
+          <div className="course-image-wrapper">
+            <img
+              src={course.image}
+              alt={course.course}
+              className="course-image"
+            />
+          </div>
 
-                    <div className="flex flex-col gap-6">
-                      <div className="flex flex-col gap-3">
-                        <h3 className="card-heading">{course.course}</h3>
-                        <p className="body-text">{course.title}</p>
-                        <p className="body-text">{course.hook}</p>
-                      </div>
+          <div className="flex flex-col gap-6">
 
-                      <div className="pt-2">
-                        <button onClick={() => setSelectedCourse(course)} className="primary-button">
-                          {course.cta}
-                        </button>
-                      </div>
-                    </div>
-                  </motion.div>
-                );
-              })}
+            <div className="flex flex-col gap-3">
+              <h3 className="card-heading">
+                {course.course}
+              </h3>
+
+              <p className="body-text">
+                {course.title}
+              </p>
+
+              <p className="body-text">
+                {course.hook}
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <a
+  href="https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="primary-button inline-flex items-center justify-center"
+>
+  {course.cta}
+</a>
+            </div>
+
+          </div>
+
+        </TiltCard>
+      </motion.div>
+    );
+  })}
+</motion.div>
+          
 
             </div>
 
           </div>
 
-        </div>
-        <CourseRegisterButton />
+
+        
       </section>
 
       {/* LEARNING PATHS */}
@@ -163,12 +199,17 @@ export default function CoursesSection() {
 
       {/* MODAL */}
 
-      {selectedCourse && (
+      {/* MODAL */}
+
+{/* MODAL */}
+{selectedCourse && (
   <CourseModal
     course={selectedCourse}
     onClose={() => setSelectedCourse(null)}
   />
 )}
-    </main>
+
+</main>
+   
   );
 }

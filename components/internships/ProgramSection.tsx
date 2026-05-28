@@ -1,19 +1,15 @@
 "use client";
 import { useState } from "react";
 import InternshipModal from "./InternshipModal";
-import InternshipApplyButton from "@/components/actions/InternshipApplyButton";
+
 export default function ProgramsSection() {
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  
   const [selectedInternship, setSelectedInternship] = useState("");
 
   const openModal = (title: string) => {
-    setSelectedInternship(title);
-    setIsModalOpen(true);
-  };
-
-  const closeModal = () => {
-    setIsModalOpen(false);
-  };
+    
+  setSelectedInternship(title);
+};
 
   return (
     <section className="section-spacing container-width">
@@ -121,7 +117,7 @@ export default function ProgramsSection() {
     onClose={() => setSelectedInternship("")}
   />
 )}
-<InternshipApplyButton />
+
     </section>
   );
 }
