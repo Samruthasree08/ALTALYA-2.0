@@ -1,0 +1,115 @@
+.reviews-hero-section {
+  position: relative;
+
+  padding-top: 180px;
+  padding-bottom: 90px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   HERO WRAPPER (GLOBAL MATCH)
+========================= */
+
+.reviews-hero {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  gap: 36px;
+
+  max-width: 980px;
+  margin-inline: auto;
+}
+
+/* =========================
+   CONTENT BLOCK (GLOBAL RHYTHM)
+========================= */
+
+.reviews-hero-content {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 28px;
+}
+
+/* =========================
+   TYPOGRAPHY CONSTRAINTS
+========================= */
+
+.reviews-heading {
+  max-width: 860px;
+}
+
+.reviews-subtext {
+  max-width: 760px;
+}
+
+/* =========================
+   EYEBROW FIX (NO MARGIN HACKS)
+========================= */
+
+.reviews-hero .eyebrow {
+  margin: 0;
+}
+
+/* =========================
+   PREMIUM BACKGROUND GLOW
+========================= */
+
+.reviews-hero::before {
+  content: "";
+
+  position: absolute;
+
+  top: -140px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 520px;
+  height: 520px;
+
+  background: radial-gradient(
+    rgba(14,165,233,0.12),
+    transparent 70%
+  );
+
+  filter: blur(40px);
+
+  z-index: -1;
+
+  pointer-events: none;
+}
+
+/* =========================
+   RESPONSIVE (GLOBAL CONSISTENCY)
+========================= */
+
+@media (max-width: 768px) {
+  .reviews-hero-section {
+    padding-top: 150px;
+    padding-bottom: 100px;
+  }
+
+  .reviews-hero {
+    gap: 28px;
+  }
+
+  .reviews-hero-content {
+    gap: 22px;
+  }
+
+  .reviews-heading {
+    max-width: 100%;
+  }
+
+  .reviews-subtext {
+    max-width: 100%;
+  }
+}

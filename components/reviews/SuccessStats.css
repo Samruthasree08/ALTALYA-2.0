@@ -1,0 +1,117 @@
+.success-stats-section {
+  position: relative;
+}
+
+/* =========================
+   HEADER (GLOBAL SYSTEM ALIGNMENT)
+========================= */
+
+.stats-header {
+  max-width: 850px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}
+
+.stats-heading {
+  max-width: 820px;
+}
+
+.stats-subtext {
+  max-width: 700px;
+  line-height: 1.9;
+  color: var(--color-ghost);
+}
+
+/* =========================
+   GRID SYSTEM (MATCH HOME UI GRID RHYTHM)
+========================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* =========================
+   CARD (UNIFIED WITH DESIGN SYSTEM)
+========================= */
+
+.stats-card {
+  position: relative;
+
+  min-height: 240px;
+
+  padding: 26px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  gap: 16px;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.78);
+
+  border: 1px solid rgba(14, 165, 233, 0.08);
+
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+
+  backdrop-filter: blur(10px);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* hover consistent with why-card / compact-stat-card */
+.stats-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(14, 165, 233, 0.22);
+
+  box-shadow: 0 10px 30px rgba(14, 165, 233, 0.08);
+}
+
+/* =========================
+   NUMBER (GLOBAL TYPO SCALE)
+========================= */
+
+.stats-number {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1;
+
+  color: var(--color-white);
+}
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.stats-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+
+  color: var(--color-ghost);
+}
+
+/* =========================
+   RESPONSIVE (SYSTEM MATCH)
+========================= */
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
