@@ -218,3 +218,13 @@
     border-radius: 24px;
   }
 }
+.course-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+.auth-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+}

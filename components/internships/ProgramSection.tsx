@@ -9,6 +9,7 @@ type Internship = {
 };
 
 export default function ProgramsSection() {
+
   const [selectedInternship, setSelectedInternship] =
     useState<Internship | null>(null);
 
@@ -34,18 +35,22 @@ export default function ProgramsSection() {
         {/* TRACK 01 */}
         <div className="glow-card">
 
-          <p className="eyebrow">Track 01 — Training Program</p>
+          <p className="eyebrow">
+            Track 01 — Training Program
+          </p>
 
           <h2 className="card-heading">
             Skill Development Internship
           </h2>
 
           <div className="internship-image-wrapper">
+
             <img
               src="/internships/skill.jpg"
               alt="Skill Internship"
               className="internship-image"
             />
+
           </div>
 
           <p className="body-text">
@@ -63,29 +68,34 @@ export default function ProgramsSection() {
               openModal({
                 title: "Skill Development Internship",
                 formLink:
-                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform"
+                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform",
               })
             }
           >
             Learn More
           </button>
+
         </div>
 
         {/* TRACK 02 */}
         <div className="glow-card">
 
-          <p className="eyebrow">Track 02 — Project-Based Program</p>
+          <p className="eyebrow">
+            Track 02 — Project-Based Program
+          </p>
 
           <h2 className="card-heading">
             Industry Project Internship
           </h2>
 
           <div className="internship-image-wrapper">
+
             <img
               src="/internships/product.jpg"
               alt="Product Internship"
               className="internship-image"
             />
+
           </div>
 
           <p className="body-text">
@@ -98,12 +108,13 @@ export default function ProgramsSection() {
               openModal({
                 title: "Industry Project Internship",
                 formLink:
-                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform"
+                  "https://docs.google.com/forms/d/e/1FAIpQLSdnZu3ZXrgBuPv7m0Y6qqD3v7gi-WJtzMgVpQtiiAb8DJJh-w/viewform",
               })
             }
           >
             Learn More
           </button>
+
         </div>
 
       </div>

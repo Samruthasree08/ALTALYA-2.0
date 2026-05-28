@@ -18,6 +18,7 @@ export default function InternshipModal({
   const { isLoggedIn, setOpenAuth } = useAuth();
 
   const handleApply = () => {
+
     if (!isLoggedIn) {
       setOpenAuth(true);
       return;
@@ -28,6 +29,7 @@ export default function InternshipModal({
 
   return (
     <div className="course-popup-overlay">
+
       <div className="course-popup-container">
 
         <div className="course-popup-content">
@@ -50,7 +52,8 @@ export default function InternshipModal({
 
           {/* DESCRIPTION */}
           <p className="course-popup-description">
-            Gain real-world industry experience through structured training and projects.
+            Gain real-world industry experience through structured
+            training, mentorship, and practical project execution.
           </p>
 
           {/* CTA */}
@@ -64,6 +67,7 @@ export default function InternshipModal({
         </div>
 
       </div>
+
     </div>
   );
 }

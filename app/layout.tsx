@@ -33,6 +33,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
+
       <body className={spaceGrotesk.variable}>
 
         <AuthProvider>
@@ -50,7 +51,7 @@ export default function RootLayout({
         </AuthProvider>
 
       </body>
+
     </html>
-    
   );
 }

@@ -13,9 +13,9 @@ export const featuredCourses = [
       "Modern UI/UX Workflows",
       "Industry Design Practices",
     ],
-    cta: "Explore Program",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
-
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -32,8 +32,9 @@ export const featuredCourses = [
       "Cloud Deployment Skills",
       "Industry DevOps Exposure",
     ],
-    cta: "Start Your Cloud Journey",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -50,8 +51,9 @@ export const featuredCourses = [
       "Docker & Automation",
       "Enterprise DevOps Skills",
     ],
-    cta: "Become a DevOps Engineer",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -68,8 +70,9 @@ export const featuredCourses = [
       "AI Model Development",
       "Data-Driven Technologies",
     ],
-    cta: "Explore AI & ML",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -86,8 +89,9 @@ export const featuredCourses = [
       "Future-Focused Skills",
       "Real Industry Projects",
     ],
-    cta: "Build with AI",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -104,8 +108,9 @@ export const featuredCourses = [
       "Modern Mobile UI",
       "Real App Development",
     ],
-    cta: "Start App Development",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -122,8 +127,9 @@ export const featuredCourses = [
       "Spring Boot Development",
       "Real-Time Web Projects",
     ],
-    cta: "Become a Full Stack Developer",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
 
   {
@@ -140,9 +146,8 @@ export const featuredCourses = [
       "Dynamic Web Platforms",
       "Project-Based Learning",
     ],
-    cta: "Learn Python Full Stack",
-    formLink: "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
+    cta: "Register Now",
+    formLink:
+      "https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header",
   },
-
-  
 ];
