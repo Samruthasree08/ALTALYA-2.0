@@ -6,7 +6,10 @@ import { useEffect } from "react";
 export default function SmoothScroll() {
   useEffect(() => {
     const lenis = new Lenis({
+      duration: 1.2,
       smoothWheel: true,
+      wheelMultiplier: 1,
+      touchMultiplier: 2,
     });
 
     function raf(time: number) {

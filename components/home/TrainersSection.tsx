@@ -1,4 +1,4 @@
-import Image from "next/image";
+import TrainerCard from "@/components/animations/trainer-card";
 
 const trainers = [
   {
@@ -35,33 +35,10 @@ export default function TrainersSection() {
 
           <div className="trainers-grid">
             {trainers.map((trainer) => (
-              <div key={trainer.name} className="trainer-mini-card">
-
-                <div className="trainer-avatar-wrapper">
-                  <Image
-                    src={trainer.image}
-                    alt={trainer.name}
-                    width={120}
-                    height={120}
-                    className="trainer-avatar"
-                  />
-                </div>
-
-                <div className="trainer-mini-content">
-                  <h3 className="card-heading">
-                    {trainer.name}
-                  </h3>
-
-                  <p className="trainer-role">
-                    {trainer.role}
-                  </p>
-
-                  <p className="trainer-quote">
-                    "{trainer.quote}"
-                  </p>
-                </div>
-
-              </div>
+              <TrainerCard
+                key={trainer.name}
+                trainer={trainer}
+              />
             ))}
           </div>
 
