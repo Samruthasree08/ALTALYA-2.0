@@ -1,32 +1,63 @@
+"use client";
+
+import { motion } from "framer-motion";
+
 import Button from "@/components/ui/Button";
 import Reveal from "@/components/animations/reveal";
+
+import HeroParticles from "@/components/animations/hero-particles";
+import WordReveal from "@/components/animations/word-reveal";
 
 export default function HeroSection() {
   return (
     <section className="hero-section">
+
+      <HeroParticles />
+
       <div className="container-width">
-        <div className="hero-wrapper">
+        <div
+          className="hero-wrapper"
+          style={{
+            position: "relative",
+            zIndex: 2,
+          }}
+        >
 
           <Reveal>
             <div className="hero-content">
 
-              <h1 className="hero-heading">
-                AI is replacing jobs.
-                <br />
-                Be the one who builds AI instead.
-              </h1>
+              <WordReveal
+                className="hero-heading"
+                text="AI is replacing jobs. Be the one who builds AI instead."
+              />
 
-              <p className="hero-subtext">
+              <motion.p
+                className="hero-subtext"
+                initial={{ opacity: 0, y: 30 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{
+                  duration: 0.9,
+                  delay: 1,
+                }}
+              >
                 Live training by industry experts.
                 <br />
-                Online · Offline 
-              </p>
+                Online · Offline
+              </motion.p>
 
             </div>
           </Reveal>
 
           <Reveal>
-            <div className="hero-actions">
+            <motion.div
+              className="hero-actions"
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.8,
+                delay: 1.3,
+              }}
+            >
 
               <button
                 className="primary-button"
@@ -35,13 +66,21 @@ export default function HeroSection() {
                 Explore Courses
               </button>
 
-            </div>
+            </motion.div>
           </Reveal>
 
           <Reveal>
-            <p className="hero-trustline">
+            <motion.p
+              className="hero-trustline"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 1,
+                delay: 1.7,
+              }}
+            >
               DPIIT Recognised · 500+ Trained · Zero Pre-recorded Content
-            </p>
+            </motion.p>
           </Reveal>
 
         </div>

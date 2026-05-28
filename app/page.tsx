@@ -33,7 +33,7 @@ export default function HomePage() {
         setShowPopup(true);
       }
 
-    }, 5000);
+    }, 30000);
 
     return () => clearTimeout(timer);
 

@@ -1,11 +1,19 @@
+"use client";
+
+import { motion } from "framer-motion";
+
 import Container from "@/components/layout/Container";
 import Section from "@/components/layout/Section";
+import WEFGlobe from "@/components/animations/wef-globe";
 import Reveal from "@/components/animations/reveal";
+import StatCounter from "@/components/animations/stat-counter";
+import LineReveal from "@/components/animations/line-reveal";
 
 export default function WhyLearnAI() {
   return (
     <Section>
       <Container>
+
         <div className="content-spacing why-ai-compact">
 
           {/* Eyebrow */}
@@ -19,39 +27,91 @@ export default function WhyLearnAI() {
           <Reveal>
             <div className="content-spacing why-ai-compact">
 
-              <div className="massive-stat">
-                65%
-              </div>
+              <motion.div
+                className="massive-stat"
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.9,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+              >
+                <StatCounter end={65} suffix="%" />
+              </motion.div>
 
-              <h2 className="section-heading why-ai-heading">
+              <motion.h2
+                className="section-heading why-ai-heading"
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.9,
+                  delay: 0.2,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+              >
                 of today's jobs won't exist in 10 years.
-              </h2>
+              </motion.h2>
 
-              <p className="body-large why-ai-content">
+              <motion.p
+                className="body-large why-ai-content"
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{
+                  duration: 0.8,
+                  delay: 0.4,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
+              >
                 But AI engineers, cloud architects, and full-stack developers?
                 The demand is exploding.
-              </p>
+              </motion.p>
 
             </div>
           </Reveal>
-
+         <div className="wef-globe-wrapper">
+          <Reveal delay={0.2}>
+            <WEFGlobe />
+          </Reveal>
+        </div>
           {/* Stats Grid */}
-          <Reveal>
-            <div className="mini-stats-grid">
+          <div className="mini-stats-grid">
 
-              {/* Card 1 */}
-              <div className="mini-stat-card">
+            {/* Card 1 */}
+            
+            <Reveal delay={0.1}>
+              <motion.div
+                className="mini-stat-card"
+                whileHover={{
+                  y: -6,
+                }}
+                transition={{
+                  duration: 0.3,
+                }}
+              >
                 <div className="stat-card-number">
-                  97M+
+                  <StatCounter end={97} suffix="M+" />
                 </div>
 
                 <p className="stat-card-label">
                   New tech roles emerging by 2025 — WEF Future of Jobs Report
                 </p>
-              </div>
+              </motion.div>
+            </Reveal>
 
-              {/* Card 2 */}
-              <div className="mini-stat-card">
+            {/* Card 2 */}
+            <Reveal delay={0.2}>
+              <motion.div
+                className="mini-stat-card"
+                whileHover={{
+                  y: -6,
+                }}
+                transition={{
+                  duration: 0.3,
+                }}
+              >
                 <div className="stat-card-number">
                   #1
                 </div>
@@ -59,43 +119,74 @@ export default function WhyLearnAI() {
                 <p className="stat-card-label">
                   AI & ML Specialist is the fastest growing job globally — LinkedIn 2024
                 </p>
+              </motion.div>
+            </Reveal>                
+
+            {/* Card 3 */}
+           <Reveal delay={0.3}>
+            <motion.div
+              className="mini-stat-card"
+              whileHover={{
+                y: -6,
+              }}
+              transition={{
+                duration: 0.3,
+              }}
+            >
+              <div className="stat-card-number">
+                <StatCounter
+                  end={30}
+                  prefix="₹"
+                  suffix="L+"
+                />
               </div>
+    
+              <p className="stat-card-label">
+                Average salary range for AI/ML roles in India — AmbitionBox 2024
+              </p>
+            </motion.div>
+          </Reveal>
 
-              {/* Card 3 */}
-              <div className="mini-stat-card">
+            {/* Card 4 */}
+            <Reveal delay={0.4}>
+              <motion.div
+                className="mini-stat-card"
+                whileHover={{
+                  y: -6,
+                }}
+                transition={{
+                  duration: 0.3,
+                }}
+              >
                 <div className="stat-card-number">
-                  ₹8–30L
-                </div>
-
-                <p className="stat-card-label">
-                  Average salary range for AI/ML roles in India — AmbitionBox 2024
-                </p>
-              </div>
-
-              {/* Card 4 */}
-              <div className="mini-stat-card">
-                <div className="stat-card-number">
-                  3.5M
+                  <StatCounter
+                    end={3.5}
+                    decimals={1}
+                    suffix="M"
+                  />
                 </div>
 
                 <p className="stat-card-label">
                   Unfilled cybersecurity jobs worldwide — ISC² 2023
                 </p>
-              </div>
+              </motion.div>
+            </Reveal>
+          </div>
+          {/* Closing Punchline */}
+          <div className="closing-punchline section-heading why-ai-heading">
 
-            </div>
-          </Reveal>
+            <LineReveal delay={0}>
+              <div>The question isn't whether to learn tech.</div>
+            </LineReveal>
 
-          {/* Closing Line */}
-          <Reveal>
-            <h2 className="section-heading why-ai-heading">
-              The question isn't whether to learn tech.
-              <br />
-              It's whether you can afford not to.
-            </h2>
-          </Reveal>
+            <LineReveal delay={0.3}>
+              <div>It's whether you can afford not to.</div>
+            </LineReveal>
+
+          </div>
 
         </div>
+
       </Container>
     </Section>
   );
