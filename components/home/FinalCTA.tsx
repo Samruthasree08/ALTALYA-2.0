@@ -21,8 +21,10 @@ export default function FinalCTA() {
           </p>
 
           <a
-            href="/auth"
+            href="https://docs.google.com/forms/d/e/1FAIpQLSdmdBcl1Al2A8CEDnpuR0DnKMS72iS67wqnbqX9tfPKMboMhA/viewform?usp=header"
             className="primary-button final-cta-button"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             Apply Now — It’s Free to Enquire
           </a>
