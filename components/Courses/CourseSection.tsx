@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { featuredCourses } from "@/data/courses";
 import CourseModal from "./CourseModal";
 
-import TiltCard from "@/animations/TiltCard";
 
 import {
   containerVariants,
@@ -109,8 +108,6 @@ export default function CoursesSection() {
                     key={course.id}
                   >
 
-                    <TiltCard className="glow-card relative overflow-hidden">
-
                       <div className="course-image-wrapper">
 
                         <img
@@ -151,8 +148,6 @@ export default function CoursesSection() {
                         </div>
 
                       </div>
-
-                    </TiltCard>
 
                   </motion.div>
                 );
