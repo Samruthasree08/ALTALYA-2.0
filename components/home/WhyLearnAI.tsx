@@ -6,7 +6,7 @@ import Container from "@/components/layout/Container";
 import Section from "@/components/layout/Section";
 import WEFGlobe from "@/components/animations/wef-globe";
 import Reveal from "@/components/animations/reveal";
-import StatCounter from "@/components/animations/stat-counter";
+import CountUp from "react-countup";
 import LineReveal from "@/components/animations/line-reveal";
 
 export default function WhyLearnAI() {
@@ -37,7 +37,13 @@ export default function WhyLearnAI() {
                   ease: [0.22, 1, 0.36, 1],
                 }}
               >
-                <StatCounter end={65} suffix="%" />
+                <CountUp
+                  end={65}
+                  suffix="%"
+                  duration={1.5}
+                  enableScrollSpy
+                  scrollSpyOnce
+                />
               </motion.div>
 
               <motion.h2
@@ -92,7 +98,13 @@ export default function WhyLearnAI() {
                 }}
               >
                 <div className="stat-card-number">
-                  <StatCounter end={97} suffix="M+" />
+                  <CountUp
+                    end={97}
+                    suffix="M+"
+                    duration={1.5}
+                    enableScrollSpy
+                    scrollSpyOnce
+                  />
                 </div>
 
                 <p className="stat-card-label">
@@ -134,10 +146,13 @@ export default function WhyLearnAI() {
               }}
             >
               <div className="stat-card-number">
-                <StatCounter
+                <CountUp
                   end={30}
                   prefix="₹"
                   suffix="L+"
+                  duration={1.5}
+                  enableScrollSpy
+                  scrollSpyOnce
                 />
               </div>
     
@@ -159,10 +174,13 @@ export default function WhyLearnAI() {
                 }}
               >
                 <div className="stat-card-number">
-                  <StatCounter
+                  <CountUp
                     end={3.5}
                     decimals={1}
                     suffix="M"
+                    duration={1.5}
+                    enableScrollSpy
+                    scrollSpyOnce
                   />
                 </div>
 

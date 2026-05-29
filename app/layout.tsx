@@ -11,8 +11,7 @@ import {
   AuthProvider,
 } from "@/components/auth/AuthProvider";
 
-import AuthModalWrapper
-from "@/components/auth/AuthModalWrapper";
+import AuthModalWrapper from "@/components/auth/AuthModalWrapper";
 
 import Chatbot from "@/components/chatbot/Chatbot";
 

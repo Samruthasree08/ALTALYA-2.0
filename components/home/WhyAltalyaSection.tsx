@@ -5,9 +5,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 import Tilt from "react-parallax-tilt";
-
-import CountUp from "react-countup";
-
+import AnimatedCounter from "@/components/animations/AnimatedCounter";
 import QuizModal from "@/components/quiz/QuizModal";
 import LiveLearningVisual from "@/components/animations/live-learning-visual";
 
@@ -267,12 +265,9 @@ export default function WhyAltalyaSection() {
             }}
           >
             <h3>
-              <CountUp
+              <AnimatedCounter
                 end={500}
                 suffix="+"
-                duration={1.5}
-                enableScrollSpy
-                scrollSpyOnce
               />
             </h3>
 
@@ -293,13 +288,10 @@ export default function WhyAltalyaSection() {
             }}
           >
             <h3>
-              <CountUp
-                end={40}
-                suffix="+"
-                duration={1.5}
-                enableScrollSpy
-                scrollSpyOnce
-              />
+             <AnimatedCounter
+              end={40}
+              suffix="+"
+            />
             </h3>
 
             <p>Placed in Jobs</p>
@@ -319,12 +311,9 @@ export default function WhyAltalyaSection() {
             }}
           >
             <h3>
-              <CountUp
+              <AnimatedCounter
                 end={10}
                 suffix="+"
-                duration={1.5}
-                enableScrollSpy
-                scrollSpyOnce
               />
             </h3>
 

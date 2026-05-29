@@ -1,17 +1,22 @@
 import recommendations from "@/data/courseRecommendations.json";
-import Link from "next/link";
+import { useRouter } from "next/navigation";
 
 type Props = {
   score: number;
+  onClose?: () => void;
 };
 
-export default function QuizResult({ score }: Props) {
-
+export default function QuizResult({ score, onClose }: Props) {
+  const router = useRouter();
   const result = recommendations.find(
     (item) =>
       score >= item.minScore &&
       score <= item.maxScore
   );
+    const goToCourses = () => {
+    onClose?.();   // close modal first → triggers GSAP cleanup
+    setTimeout(() => router.push("/courses"), 50); // then navigate
+  };
 
   return (
     <div className="content-spacing">
@@ -29,26 +34,20 @@ export default function QuizResult({ score }: Props) {
       </p>
 
       <div className="quiz-course-list">
-
         {result?.courses.map((course, index) => (
-          <Link
+          <button
             key={index}
-            href="/courses"
+            onClick={goToCourses}
             className="quiz-course-pill"
           >
             {course}
-          </Link>
+          </button>
         ))}
-
       </div>
 
-      <button
-        className="primary-button"
-        onClick={() => window.location.href = "/courses"}
-      >
+      <button className="primary-button" onClick={goToCourses}>
         Explore Courses
-        </button>
-
+      </button>
     </div>
   );
 }

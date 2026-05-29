@@ -18,37 +18,43 @@ export default function HorizontalCourses() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
   const trackRef = useRef<HTMLDivElement>(null);
+useEffect(() => {
+  const section = sectionRef.current;
+  const track = trackRef.current;
+  if (!section || !track) return;
 
-  useEffect(() => {
+  // Wait one tick so Lenis is ready
+  const id = requestAnimationFrame(() => {
+    const totalScroll = track.scrollWidth - window.innerWidth + 200;
 
-    const section = sectionRef.current;
+    const ctx = gsap.context(() => {
+      gsap.to(track, {
+        x: -totalScroll,
+        ease: "none",
+        scrollTrigger: {
+          trigger: section,
+          start: "top+=180 top",
+          end: `+=${totalScroll}`,
+          scrub: 1,
+          pin: true,
+          anticipatePin: 1,
+          onKill: () => {
+            gsap.set(track, { x: 0, clearProps: "x" });
+          },
+        },
+      });
+    }, section); // pass the DOM element directly, not the ref
 
-    const track = trackRef.current;
+    // Store ctx on the element so cleanup can reach it
+    (section as any).__gsapCtx = ctx;
+  });
 
-    if (!section || !track) return;
-
-    const totalScroll =
-      track.scrollWidth - window.innerWidth + 200;
-
-    const animation = gsap.to(track, {
-      x: -totalScroll,
-      ease: "none",
-      scrollTrigger: {
-        trigger: section,
-        start: "top+=180 top",
-        end: `+=${totalScroll}`,
-        scrub: 1,
-        pin: true,
-        anticipatePin: 1,
-      },
-    });
-
-    return () => {
-      animation.kill();
-      ScrollTrigger.getAll().forEach((t) => t.kill());
-    };
-
-  }, []);
+  return () => {
+    cancelAnimationFrame(id);
+    const ctx = (section as any).__gsapCtx;
+    if (ctx) ctx.revert();
+  };
+}, []);
 
   return (
     <section

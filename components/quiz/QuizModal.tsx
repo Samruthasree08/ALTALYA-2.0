@@ -65,7 +65,7 @@ export default function QuizModal({
             />
           </>
         ) : (
-          <QuizResult score={score} />
+          <QuizResult score={score} onClose={onClose} />
         )}
 
       </div>
