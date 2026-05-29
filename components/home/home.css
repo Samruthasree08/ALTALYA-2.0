@@ -1176,11 +1176,22 @@
 
 .horizontal-courses-track {
   display: flex;
-  gap: 48px;
-  width: max-content;
-  padding-right: 140px;
-  align-items: stretch;
-  will-change: transform;
+  flex-direction: row;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 20px 40px 40px 40px;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; 
+}
+
+.horizontal-courses-track::-webkit-scrollbar {
+  display: none; 
+}
+
+.horizontal-course-card {
+  flex-shrink: 0;
+  scroll-snap-align: start;
 }
 .horizontal-course-card {
   position: relative;
